@@ -63,6 +63,10 @@ footer .crm{color:var(--ameixa)} .escuro footer .crm{color:var(--rose2)}
 .story footer{padding-bottom:230px}
 .contador{position:absolute;right:88px;bottom:250px;z-index:3;font-size:22px;letter-spacing:.25em;color:var(--suave)}
 .centro{align-items:center;text-align:center}.centro .lead{margin-left:auto;margin-right:auto}
+.foto{position:absolute;left:0;right:0;top:0;background-size:cover;z-index:0}
+.foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(44,15,36,.92) 0%,rgba(44,15,36,.55) 16%,rgba(44,15,36,0) 32%,rgba(44,15,36,0) 62%,#2C0F24 100%)}
+.comfoto{background:#2C0F24}.comfoto main{justify-content:flex-end;padding-bottom:30px}.comfoto .montanha{display:none}
+.comfoto h1{font-size:92px}.comfoto .lead{margin-top:30px}
 .logo-grande{width:560px;margin:0 auto 70px}
 """
 
@@ -70,15 +74,21 @@ FONTES = ('<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamo
           '&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">')
 
 
-def pagina(corpo, tema='claro', eyebrow='', fonte='', story=False, contador='', logo=True):
+def pagina(corpo, tema='claro', eyebrow='', fonte='', story=False, contador='', logo=True, foto=None):
     cor = 'branco' if tema == 'escuro' else 'ameixa'
     cls = ('escuro ' if tema == 'escuro' else '') + ('story' if story else '')
     cab = f'<header><img src="../../marca/logo-{cor}.svg"><div class="eyebrow">{eyebrow}</div></header>' if logo else \
           f'<header><span></span><div class="eyebrow">{eyebrow}</div></header>'
     fnt = f'<div class="fonte">Fonte: {fonte}</div>' if fonte else ''
     cont = f'<div class="contador">{contador}</div>' if contador else ''
+    fot = ''
+    if foto:
+        arq, alt, pos, tam = (list(foto) + ['cover'])[:4]
+        fot = (f'<div class="foto" style="height:{alt}px;background-image:url(../../fotos/{arq});'
+               f'background-position:{pos};background-size:{tam}"></div>')
+        cls += ' comfoto'
     return (f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">{FONTES}<style>{CSS}</style></head>'
-            f'<body class="{cls}"><img class="montanha" src="../../marca/montanha-{cor}.svg"><div class="moldura">{cab}'
+            f'<body class="{cls}">{fot}<img class="montanha" src="../../marca/montanha-{cor}.svg"><div class="moldura">{cab}'
             f'<main>{corpo}</main>{fnt}<footer><span>Dra. Michele Themis · Otorrinolaringologista</span>'
             f'<span class="crm">{CRM}</span></footer></div>{cont}</body></html>')
 
@@ -88,11 +98,19 @@ F_AMIG = 'AAO-HNS — Diretriz de Tonsilectomia em Crianças (2019); ABORL-CCF.'
 
 PECAS = {
  # ---------------- FEED ----------------
- 'M01-Apresentacao': dict(tema='escuro', eyebrow='Otorrinolaringologia<br>Porto Seguro · BA', corpo="""
+ 'M10-Ouvir-respirar': dict(tema='escuro', eyebrow='Otorrinolaringologia<br>Porto Seguro · BA', corpo="""
    <h1>Ouvir, respirar e falar <em>bem</em> em todas as fases da vida.</h1>
    <div class="fio"></div>
    <p class="lead">Cuidado especializado em ouvido, nariz e garganta — de bebês a adultos — com atenção especial à <b>otorrino pediátrica</b> e à <b>cirurgia</b>.</p>
    <p class="nota">Para Porto Seguro e todo o extremo sul da Bahia.</p>"""),
+
+ 'M01-Apresentacao': dict(tema='escuro', eyebrow='Otorrinolaringologia<br>Porto Seguro · BA', foto=('dra-michele-consultorio.jpg', 940, '42% 62%', '175%'), corpo="""
+   <h1>Prazer, sou a Dra. Michele <em>Themis</em>.</h1>
+   <p class="lead">Otorrinolaringologista, com dedicação especial à <b>otorrino pediátrica</b> e à <b>cirurgia</b>. Cuidando de ouvido, nariz e garganta de crianças e adultos no extremo sul da Bahia.</p>"""),
+
+ 'M11-Formacao': dict(tema='escuro', eyebrow='Formação contínua', foto=('dra-michele-consultorio.jpg', 730, 'center 0%', '100%'), corpo="""
+   <h1>Atualização <em>constante</em>.</h1>
+   <p class="lead">Cada certificado representa horas de estudo em congressos e cursos, <b>no Brasil e no exterior</b> — para um cuidado baseado nas evidências mais atuais.</p>"""),
 
  'M02-Ronco-capa': dict(tema='claro', eyebrow='Otorrino pediátrica', contador='1 / 5', corpo="""
    <span class="selo">Sono infantil</span>
@@ -178,6 +196,9 @@ PECAS = {
    <div class="cta" style="justify-content:center"><span class="k">AGENDA</span> comente ou use o link na bio</div></div>"""),
 
  # ---------------- STORIES ----------------
+ 'S04-Prazer': dict(story=True, tema='escuro', eyebrow='Prazer!', foto=('dra-michele-consultorio.jpg', 1560, '45% 60%', 'auto 190%'), corpo="""
+   <h1>Dra. Michele <em>Themis</em></h1>
+   <p class="lead">Otorrinolaringologista em Porto Seguro · crianças e adultos.</p>"""),
  'S01-Ronco': dict(story=True, tema='claro', eyebrow='Novo no feed', corpo="""
    <span class="selo">Sono infantil</span>
    <h1>Seu filho <em>ronca</em>?</h1>

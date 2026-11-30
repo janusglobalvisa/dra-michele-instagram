@@ -42,7 +42,7 @@ Proporção do mês: 40% pediatria · 30% dia a dia · 20% autoridade · 10% cl�
 ## 4. Primeira leva (pronta, aguardando aprovação)
 | Ordem | Peça | Tipo |
 |---|---|---|
-| 1 | M01 Apresentação | feed |
+| 1 | M01 Apresentação com foto ("Prazer, sou a Dra. Michele Themis") | feed |
 | 2 | M02 Ronco na infância (5 lâminas) | carrossel |
 | 3 | M04 Ouvido de nadador (verão) | feed |
 | 4 | R01 Boca aberta | reel |
@@ -52,7 +52,9 @@ Proporção do mês: 40% pediatria · 30% dia a dia · 20% autoridade · 10% cl�
 | 8 | M07 Rinite | feed |
 | 9 | M08 Dor de ouvido na criança | feed |
 | 10 | M09 Clínica / regiões atendidas | feed |
-| — | S01 Ronco · S02 Agende · S03 Orelhinha | stories |
+| 11 | M11 Formação contínua (parede de certificados) | feed |
+| 12 | M10 Ouvir, respirar e falar bem (manifesto) | feed |
+| — | S04 Prazer (foto) · S01 Ronco · S02 Agende · S03 Orelhinha | stories |
 
 Próximas pautas: currículo e formação no exterior (com foto), "o que esperar da cirurgia do seu filho",
 zumbido, labirintite/tontura, perda auditiva no idoso, voz e rouquidão, sinusite × resfriado, ouvido em
@@ -76,8 +78,9 @@ ar, sangramento, febre alta em bebê) → orientar pronto-socorro.
 ## 6. Pendências para ativar
 - [ ] Link de agendamento e/ou telefone/WhatsApp (vão no `{CONTATO}` das legendas e do direct).
 - [ ] Confirmar UF do CRM (BA).
-- [ ] @ do Instagram, conta **Profissional (Empresa ou Criador)** ligada a uma Página do Facebook,
+- [x] Instagram: @clinicacoscportoseguro.
+- [ ] Conta do Instagram conta **Profissional (Empresa ou Criador)** ligada a uma Página do Facebook,
       e acesso de administrador para o Mario (ou token da conta) — hoje o acesso conectado não enxerga essa conta.
 - [ ] Currículo resumido (formação, especializações e congressos no exterior, sociedades) para as peças de autoridade.
-- [ ] 5–10 fotos profissionais da Dra. e da clínica (aumentam muito o reconhecimento).
+- [x] 2 fotos no consultório (em `fotos/`). Desejável: mais 5–10 (fachada, recepção, sala de exames, com jaleco, em congresso).
 - [ ] Endereço da clínica e cidades onde atende.

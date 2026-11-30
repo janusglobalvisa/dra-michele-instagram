@@ -14,7 +14,7 @@
       "imagens": [
         "M01-Apresentacao.jpg"
       ],
-      "legenda": "Ouvir, respirar e falar bem fazem diferença em todas as fases da vida — do primeiro choro do bebê à rotina do adulto.\n\nAqui você vai encontrar informação de qualidade sobre ouvido, nariz e garganta, sempre baseada nas sociedades médicas, com atenção especial à otorrino pediátrica e à cirurgia.\n\nAtendimento para Porto Seguro, Arraial d'Ajuda, Trancoso, Santa Cruz Cabrália, Eunápolis e todo o extremo sul da Bahia.\n\nTem alguma dúvida? Comente AGENDA que enviamos o link de agendamento no direct.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #otorrinopediatrico #eunapolis #trancoso #arraialdajuda",
+      "legenda": "Prazer, sou a Dra. Michele Themis! 💜\n\nSou otorrinolaringologista e cuido de ouvido, nariz e garganta de crianças e adultos, com dedicação especial à otorrino pediátrica e à cirurgia.\n\nPor aqui você vai encontrar informação de qualidade, sempre baseada nas sociedades médicas, para cuidar melhor de você e da sua família.\n\nAtendo pacientes de Porto Seguro, Arraial d'Ajuda, Trancoso, Santa Cruz Cabrália, Eunápolis e de todo o extremo sul da Bahia.\n\nConta aqui nos comentários: qual assunto de otorrino você quer ver por aqui? Ou comente AGENDA para receber o link de agendamento.\n\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #otorrinopediatrico #eunapolis #trancoso #arraialdajuda",
       "status": "rascunho",
       "publicado_em": null,
       "permalink": null,
@@ -124,6 +124,30 @@
       "erro": null
     },
     {
+      "id": "m10-ouvir-respirar",
+      "tipo": "feed",
+      "imagens": [
+        "M10-Ouvir-respirar.jpg"
+      ],
+      "legenda": "Ouvir, respirar e falar bem fazem diferença em todas as fases da vida — do primeiro choro do bebê à rotina do adulto.\n\nAqui você vai encontrar informação de qualidade sobre ouvido, nariz e garganta, sempre baseada nas sociedades médicas, com atenção especial à otorrino pediátrica e à cirurgia.\n\nAtendimento para Porto Seguro, Arraial d'Ajuda, Trancoso, Santa Cruz Cabrália, Eunápolis e todo o extremo sul da Bahia.\n\nTem alguma dúvida? Comente AGENDA que enviamos o link de agendamento no direct.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #otorrinopediatrico #eunapolis #trancoso #arraialdajuda",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "m11-formacao",
+      "tipo": "feed",
+      "imagens": [
+        "M11-Formacao.jpg"
+      ],
+      "legenda": "Atualização constante. 📚\n\nCada certificado na parede do consultório representa horas de estudo em congressos, cursos e especializações, no Brasil e no exterior.\n\nNa medicina, as recomendações evoluem o tempo todo — e acompanhar essa evolução é parte do cuidado com cada paciente.\n\nComente AGENDA para receber o link de agendamento.\n\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #educacaomedica #congressomedico #eunapolis #trancoso #arraialdajuda",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
       "id": "r01-boca-aberta",
       "tipo": "reel",
       "imagens": [
@@ -164,6 +188,18 @@
       "tipo": "story",
       "imagens": [
         "S03-Orelhinha.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "s04-prazer",
+      "tipo": "story",
+      "imagens": [
+        "S04-Prazer.jpg"
       ],
       "legenda": "",
       "status": "rascunho",
