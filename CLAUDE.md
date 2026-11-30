@@ -2,13 +2,15 @@
 
 Responda sempre em português do Brasil, de forma didática: um passo de cada vez, com o caminho exato dos menus.
 
-Santa Catharina Clínica Otorrinolaringológica · Porto Seguro – BA.
+Clínica Otorrinolaringológica Santa Catharina ("COSC") · Instagram @clinicacoscportoseguro
+Av. Raimundo Costa Sampaio, 92 (antiga Rua do Cais), Centro, Porto Seguro – BA.
+Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201.
 Dra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209 (UF a confirmar).
 
 ## O que existe
 - `GUIA.md` — identidade visual, regras do CFM (Res. 2.336/2023), rotina semanal, roteiro de respostas e pendências. Leia antes de criar qualquer peça.
 - `fila.json` — fila de publicação (feed, carrossel, reel, story) com legendas; status `rascunho` até a aprovação.
-  `{CONTATO}` nas legendas = link/telefone de agendamento (`config.contato_agendamento`); nunca publicar com ele vazio.
+  Contatos já preenchidos nas legendas (`config.contato_agendamento`). Currículo na seção 7 do `GUIA.md`.
 - `marca/` — logo em vetor (ameixa e branco) e a montanha do logo.
 - `fonte/pecas.py` (textos e layout) → `node fonte/render.js` gera `posts/` (1080×1350) e `stories/` (1080×1920).
 - Reels: HTML com `render(t)` em `fonte/html/`, gravado com `fonte/motor/rec.js` e montado com `fonte/motor/encode.sh` → `reels/`.

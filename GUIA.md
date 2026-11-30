@@ -1,6 +1,8 @@
 # Instagram da Dra. Michele Themis — guia da rotina
 
-Santa Catharina Clínica Otorrinolaringológica · Porto Seguro – BA
+Clínica Otorrinolaringológica Santa Catharina · Instagram @clinicacoscportoseguro
+Av. Raimundo Costa Sampaio, 92 (antiga Rua do Cais), Centro, Porto Seguro – BA — em frente à fila de entrada de carros da balsa
+Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201
 **Dra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209** (UF "BA" a confirmar)
 
 ## 1. Identidade visual
@@ -43,6 +45,7 @@ Proporção do mês: 40% pediatria · 30% dia a dia · 20% autoridade · 10% cl�
 | Ordem | Peça | Tipo |
 |---|---|---|
 | 1 | M01 Apresentação com foto ("Prazer, sou a Dra. Michele Themis") | feed |
+| 1b | M12 Formação e trajetória (currículo, 4 lâminas) | carrossel |
 | 2 | M02 Ronco na infância (5 lâminas) | carrossel |
 | 3 | M04 Ouvido de nadador (verão) | feed |
 | 4 | R01 Boca aberta | reel |
@@ -54,7 +57,7 @@ Proporção do mês: 40% pediatria · 30% dia a dia · 20% autoridade · 10% cl�
 | 10 | M09 Clínica / regiões atendidas | feed |
 | 11 | M11 Formação contínua (parede de certificados) | feed |
 | 12 | M10 Ouvir, respirar e falar bem (manifesto) | feed |
-| — | S04 Prazer (foto) · S01 Ronco · S02 Agende · S03 Orelhinha | stories |
+| — | S04 Prazer (foto) · S05 Onde estamos · S02 Agende · S01 Ronco · S03 Orelhinha | stories |
 
 Próximas pautas: currículo e formação no exterior (com foto), "o que esperar da cirurgia do seu filho",
 zumbido, labirintite/tontura, perda auditiva no idoso, voz e rouquidão, sinusite × resfriado, ouvido em
@@ -68,7 +71,9 @@ Só para comentários com palavra-chave. Nunca dar diagnóstico, nunca falar de 
 
 **Direct:**
 > Olá! Obrigada pelo interesse. Para agendar sua consulta com a Dra. Michele Themis (Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209):
-> 📅 {CONTATO}
+> 📅 Site: dramichelethemis.com
+> 💬 WhatsApp: (73) 98874-0491
+> ☎️ Telefone: (73) 98861-2201
 > Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado.
 
 **Perguntas clínicas no direct** (ex.: "meu filho está com dor de ouvido, o que dou?"): não são respondidas
@@ -76,11 +81,22 @@ automaticamente; a rotina avisa a clínica com resumo e sugestão de resposta. S
 ar, sangramento, febre alta em bebê) → orientar pronto-socorro.
 
 ## 6. Pendências para ativar
-- [ ] Link de agendamento e/ou telefone/WhatsApp (vão no `{CONTATO}` das legendas e do direct).
+- [x] Contatos de agendamento (já nas legendas, peças e respostas).
 - [ ] Confirmar UF do CRM (BA).
 - [x] Instagram: @clinicacoscportoseguro.
-- [ ] Conta do Instagram conta **Profissional (Empresa ou Criador)** ligada a uma Página do Facebook,
+- [ ] Conta **Profissional (Empresa ou Criador)** ligada a uma Página do Facebook,
       e acesso de administrador para o Mario (ou token da conta) — hoje o acesso conectado não enxerga essa conta.
-- [ ] Currículo resumido (formação, especializações e congressos no exterior, sociedades) para as peças de autoridade.
+- [x] Currículo (carrossel M12). Ver seção 7.
 - [x] 2 fotos no consultório (em `fotos/`). Desejável: mais 5–10 (fachada, recepção, sala de exames, com jaleco, em congresso).
-- [ ] Endereço da clínica e cidades onde atende.
+- [x] Endereço (M09 e story S05). Confirmar se atende em outras cidades além de Porto Seguro.
+
+## 7. Currículo (fonte: informado pela clínica em 30/11/2026)
+- Medicina e Otorrinolaringologia — UNIFESP-EPM; Título de Especialista em ORL — ABORL-CCF (RQE 10.209).
+- Especializações: ORL Infantil (UNIFESP-EPM); Rinologia e Cirurgia Estética Facial (FCMSCSP);
+  Rinologia e Cirurgia Endoscópica Nasossinusal (Universidade de Graz, Áustria); Pós-graduação em
+  Cirurgia Plástica Facial (Instituto Jurado).
+- Sociedades: ABORL-CCF; Academia Brasileira de Otorrino Pediátrica; IAPO (membro efetivo); IFFPSS;
+  Academia Brasileira de Cirurgia Plástica da Face (membro efetivo).
+- Cuidado CFM: a especialidade registrada é Otorrinolaringologia (RQE). Cursos e pós-graduações aparecem
+  sempre como "especialização/pós-graduação em …" com a instituição — nunca como "especialista em cirurgia
+  plástica". Conteúdo de estética facial: só educativo, sem antes/depois e sem promessa de resultado.

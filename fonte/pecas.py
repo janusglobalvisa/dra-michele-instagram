@@ -112,6 +112,31 @@ PECAS = {
    <h1>Atualização <em>constante</em>.</h1>
    <p class="lead">Cada certificado representa horas de estudo em congressos e cursos, <b>no Brasil e no exterior</b> — para um cuidado baseado nas evidências mais atuais.</p>"""),
 
+ 'M12-Curriculo-capa': dict(tema='escuro', eyebrow='Formação e trajetória', contador='1 / 4', foto=('dra-michele-consultorio.jpg', 940, '50% 58%', '150%'), corpo="""
+   <h1>Formação, <em>trajetória</em> e atualização.</h1>
+   <p class="lead">Conheça a formação da Dra. Michele Themis <b>→</b></p>"""),
+ 'M12-Curriculo-2': dict(tema='claro', eyebrow='Formação e trajetória', contador='2 / 4', corpo="""
+   <h2>Formação</h2>
+   <ul class="pontos">
+    <li><b>Medicina</b><br>UNIFESP – Escola Paulista de Medicina</li>
+    <li><b>Otorrinolaringologia</b><br>UNIFESP – Escola Paulista de Medicina</li>
+    <li><b>Título de Especialista em Otorrinolaringologia</b><br>ABORL-CCF</li></ul>"""),
+ 'M12-Curriculo-3': dict(tema='claro', eyebrow='Formação e trajetória', contador='3 / 4', corpo="""
+   <h2><em>Especializações</em></h2>
+   <ul class="pontos">
+    <li><b>Otorrinolaringologia Infantil</b><br>UNIFESP – Escola Paulista de Medicina</li>
+    <li><b>Rinologia e Cirurgia Estética Facial</b><br>Santa Casa de São Paulo (FCMSCSP)</li>
+    <li><b>Rinologia e Cirurgia Endoscópica Nasossinusal</b><br>Universidade de Graz – Áustria</li>
+    <li><b>Pós-graduação em Cirurgia Plástica Facial</b><br>Instituto Jurado</li></ul>"""),
+ 'M12-Curriculo-4': dict(tema='escuro', eyebrow='Formação e trajetória', contador='4 / 4', corpo="""
+   <h2>Sociedades <em>científicas</em></h2>
+   <ul class="pontos" style="font-size:30px">
+    <li>Associação Brasileira de Otorrinolaringologia e Cirurgia Cérvico-Facial (ABORL-CCF)</li>
+    <li>Academia Brasileira de Otorrino Pediátrica</li>
+    <li>IAPO – Interamerican Association of Pediatric Otorhinolaryngology (membro efetivo)</li>
+    <li>IFFPSS – International Federation of Facial Plastic Surgery Societies</li>
+    <li>Academia Brasileira de Cirurgia Plástica da Face (membro efetivo)</li></ul>"""),
+
  'M02-Ronco-capa': dict(tema='claro', eyebrow='Otorrino pediátrica', contador='1 / 5', corpo="""
    <span class="selo">Sono infantil</span>
    <h1>Ronco na infância <em>não</em> é normal.</h1>
@@ -193,7 +218,8 @@ PECAS = {
    <img class="logo-grande" src="../../marca/logo-branco.svg">
    <h2 style="font-size:76px">Cuidado especializado, <em>perto</em> de você.</h2>
    <p class="lead" style="margin-top:10px">Para pacientes de Porto Seguro, Arraial d'Ajuda, Trancoso, Santa Cruz Cabrália, Eunápolis e de todo o extremo sul da Bahia.</p>
-   <div class="cta" style="justify-content:center"><span class="k">AGENDA</span> comente ou use o link na bio</div></div>"""),
+   <p class="nota" style="margin-top:26px;font-style:normal">Av. Raimundo Costa Sampaio, 92 · Centro · Porto Seguro – BA<br>WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201</p>
+   <div class="cta" style="justify-content:center"><span class="k">AGENDE</span> dramichelethemis.com</div></div>"""),
 
  # ---------------- STORIES ----------------
  'S04-Prazer': dict(story=True, tema='escuro', eyebrow='Prazer!', foto=('dra-michele-consultorio.jpg', 1560, '45% 60%', 'auto 190%'), corpo="""
@@ -207,7 +233,15 @@ PECAS = {
  'S02-Agende': dict(story=True, tema='escuro', eyebrow='Agendamento', corpo="""
    <h1>Agende sua <em>consulta</em>.</h1>
    <p class="lead">Otorrinolaringologia para crianças e adultos em Porto Seguro.</p>
-   <div class="cta"><span class="k">LINK NA BIO</span></div>"""),
+   <ul class="pontos" style="margin-top:60px">
+    <li><b>Site</b> · dramichelethemis.com</li>
+    <li><b>WhatsApp</b> · (73) 98874-0491</li>
+    <li><b>Telefone</b> · (73) 98861-2201</li></ul>"""),
+ 'S05-Onde-estamos': dict(story=True, tema='claro', eyebrow='Onde estamos', corpo="""
+   <h1>Clínica Otorrinolaringológica <em>Santa Catharina</em></h1>
+   <p class="lead">Av. Raimundo Costa Sampaio, 92<br>(antiga Rua do Cais) · Centro<br>Porto Seguro – BA</p>
+   <p class="nota">Em frente à fila de entrada de carros da balsa.</p>
+   <div class="cta"><span class="k">AGENDE</span> dramichelethemis.com</div>"""),
  'S03-Orelhinha': dict(story=True, tema='claro', eyebrow='Você sabia?', fonte='Lei Federal 12.303/2010.', corpo="""
    <h1>O teste da orelhinha é <em>obrigatório</em> e gratuito.</h1>
    <p class="lead">O ideal é fazer até o 1º mês de vida. Seu bebê já fez?</p>"""),
