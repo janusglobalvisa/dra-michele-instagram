@@ -83,7 +83,10 @@ ar, sangramento, febre alta em bebê) → orientar pronto-socorro.
 ## 6. Pendências para ativar
 - [x] Contatos de agendamento (já nas legendas, peças e respostas).
 - [ ] Confirmar UF do CRM (BA).
-- [x] Instagram: @clinicacoscportoseguro.
+- [x] Instagram: @clinicacoscportoseguro — conta profissional (categoria Medicina e saúde), já ligada à
+      Página do Facebook "Clínica Dra Michele Th…". Em 30/11/2026: 14 posts, 1.140 seguidores.
+      Bio atual cita: Otorrino adulto e infantil, Rinoplastia, Voz e Canto, Fono, Psicologia, Canto, Fisio;
+      link de agendamento Doctoralia (www.doctoralia.com.br/z/OUOEtk).
 - [ ] Conta **Profissional (Empresa ou Criador)** ligada a uma Página do Facebook,
       e acesso de administrador para o Mario (ou token da conta) — hoje o acesso conectado não enxerga essa conta.
 - [x] Currículo (carrossel M12). Ver seção 7.
