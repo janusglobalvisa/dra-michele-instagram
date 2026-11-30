@@ -1,0 +1,175 @@
+{
+  "config": {
+    "ig_user_id": "",
+    "graph_version": "v23.0",
+    "contato_agendamento": "",
+    "image_base_url": "https://raw.githubusercontent.com/janusglobalvisa/dra-michele-instagram/main/posts/",
+    "video_base_url": "https://raw.githubusercontent.com/janusglobalvisa/dra-michele-instagram/main/reels/",
+    "story_base_url": "https://raw.githubusercontent.com/janusglobalvisa/dra-michele-instagram/main/stories/"
+  },
+  "posts": [
+    {
+      "id": "m01-apresentacao",
+      "tipo": "feed",
+      "imagens": [
+        "M01-Apresentacao.jpg"
+      ],
+      "legenda": "Ouvir, respirar e falar bem fazem diferença em todas as fases da vida — do primeiro choro do bebê à rotina do adulto.\n\nAqui você vai encontrar informação de qualidade sobre ouvido, nariz e garganta, sempre baseada nas sociedades médicas, com atenção especial à otorrino pediátrica e à cirurgia.\n\nAtendimento para Porto Seguro, Arraial d'Ajuda, Trancoso, Santa Cruz Cabrália, Eunápolis e todo o extremo sul da Bahia.\n\nTem alguma dúvida? Comente AGENDA que enviamos o link de agendamento no direct.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #otorrinopediatrico #eunapolis #trancoso #arraialdajuda",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "m02-ronco-infantil",
+      "tipo": "carrossel",
+      "imagens": [
+        "M02-Ronco-capa.jpg",
+        "M02-Ronco-2.jpg",
+        "M02-Ronco-3.jpg",
+        "M02-Ronco-4.jpg",
+        "M02-Ronco-5.jpg"
+      ],
+      "legenda": "Ronco na infância não é normal — e muitos pais só descobrem isso na consulta. 👇\n\nSinais de alerta:\n1. Ronco 3 ou mais noites por semana\n2. Pausas ou engasgos durante o sono\n3. Respiração pela boca\n4. Sono agitado, pescoço esticado ou dormir sentado\n5. Xixi na cama depois do desfralde\n6. Cansaço, irritabilidade ou desatenção na escola\n\nUma causa comum é o aumento de amígdalas e adenoide. O diagnóstico é feito pelo otorrinolaringologista.\n\nSalve e envie para quem tem filhos pequenos. Comente SONO e enviamos o link de agendamento no direct.\n\nFonte: American Academy of Pediatrics — Diagnosis and Management of Childhood Obstructive Sleep Apnea Syndrome (2012); ABORL-CCF.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #roncoinfantil #apneiadosono #respiracaobucal #maternidade #otorrinopediatrico",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "m03-mito-cotonete",
+      "tipo": "feed",
+      "imagens": [
+        "M03-Mito-cotonete.jpg"
+      ],
+      "legenda": "MITO: “cotonete limpa o ouvido”.\n\nA cera (cerúmen) protege o canal do ouvido e, na maioria das pessoas, sai sozinha. O cotonete empurra a cera para dentro, pode formar tampão e até machucar o canal ou o tímpano.\n\nO certo: limpar só a parte de fora, com a toalha, depois do banho. Sensação de ouvido tampado? Procure o otorrino.\n\nVocê sabia disso? Comente OUVIDO com sua dúvida.\n\nFonte: American Academy of Otolaryngology–Head and Neck Surgery (AAO-HNS) — Clinical Practice Guideline: Earwax/Cerumen Impaction (2017); ABORL-CCF.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #cotonete #ceradeouvido #saudeauditiva #mitoouverdade",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "m04-ouvido-de-nadador",
+      "tipo": "feed",
+      "imagens": [
+        "M04-Ouvido-de-nadador.jpg"
+      ],
+      "legenda": "Verão no extremo sul da Bahia é sinônimo de praia e piscina — e também de otite externa, o “ouvido de nadador”. 🌊\n\nComo prevenir:\n→ Seque bem a parte de fora do ouvido e incline a cabeça para a água escorrer\n→ Não use cotonete nem objetos dentro do ouvido\n→ Dor ao tocar ou puxar a orelha, coceira ou secreção? Procure o otorrino e não pingue remédios por conta própria\n\nSalve para as férias! Comente OUVIDO e enviamos o link de agendamento.\n\nFonte: AAO-HNS — Clinical Practice Guideline: Acute Otitis Externa (2014).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #otite #ouvidodenadador #veraobahia #arraialdajuda #trancoso",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "m05-teste-da-orelhinha",
+      "tipo": "feed",
+      "imagens": [
+        "M05-Teste-da-orelhinha.jpg"
+      ],
+      "legenda": "Teste da orelhinha: até o 1º mês de vida. 👶\n\nA triagem auditiva neonatal é obrigatória e gratuita em todo o Brasil (Lei 12.303/2010). A meta é:\n• até 1 mês: triagem\n• até 3 meses: diagnóstico, se a triagem alterar\n• até 6 meses: início do tratamento\n\nIdentificar cedo uma perda auditiva protege o desenvolvimento da fala e da linguagem. Mesmo com teste normal, se o bebê não reage a sons, procure avaliação.\n\nMarque uma mamãe ou papai que precisa saber disso. Comente ORELHINHA para tirar dúvidas.\n\nFonte: Lei Federal 12.303/2010; Ministério da Saúde — Diretrizes de Atenção da Triagem Auditiva Neonatal (2012).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #testedaorelhinha #triagemauditiva #recemnascido #maternidade #gestantes",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "m06-amigdalas-adenoide",
+      "tipo": "carrossel",
+      "imagens": [
+        "M06-Amigdalas-capa.jpg",
+        "M06-Amigdalas-2.jpg",
+        "M06-Amigdalas-3.jpg",
+        "M06-Amigdalas-4.jpg"
+      ],
+      "legenda": "Amígdalas e adenoide: quando a cirurgia é indicada?\n\nElas fazem parte das defesas do organismo e aumentam naturalmente na infância — nem sempre precisam ser retiradas.\n\nAs principais indicações, segundo as diretrizes:\n1. Distúrbio respiratório do sono (ronco com pausas, apneia, respiração bucal)\n2. Amigdalites de repetição: 7 ou mais episódios em 1 ano, 5 ou mais por ano em 2 anos, ou 3 ou mais por ano em 3 anos\n\nA decisão é sempre individual, após consulta, exame e, quando necessário, exame do sono.\n\nDúvidas sobre a cirurgia do seu filho? Comente CIRURGIA.\n\nFonte: AAO-HNS — Clinical Practice Guideline: Tonsillectomy in Children (Update, 2019); ABORL-CCF.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #amigdalas #adenoide #cirurgiapediatrica #otorrinopediatrico #apneiadosono",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "m07-rinite",
+      "tipo": "feed",
+      "imagens": [
+        "M07-Rinite.jpg"
+      ],
+      "legenda": "Nariz entupido o ano todo? Pode ser rinite alérgica.\n\nCuidados que ajudam:\n→ Lavagem nasal com soro fisiológico\n→ Menos ácaros: capas no colchão, roupa de cama lavada com frequência, menos tapetes e pelúcias no quarto\n→ Atenção ao descongestionante nasal de farmácia: o uso prolongado pode piorar a obstrução (efeito rebote)\n→ Sintomas persistentes merecem avaliação — o tratamento é individual\n\nComente NARIZ e enviamos o link de agendamento.\n\nFonte: IV Consenso Brasileiro sobre Rinites — ASBAI, ABORL-CCF e SBP (2017).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #rinite #rinitealergica #narizentupido #lavagemnasal",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "m08-dor-de-ouvido",
+      "tipo": "feed",
+      "imagens": [
+        "M08-Dor-de-ouvido.jpg"
+      ],
+      "legenda": "Dor de ouvido na criança: quando procurar o otorrino?\n\n• Febre alta ou dor intensa\n• Secreção saindo do ouvido\n• Dor que não melhora em 48 horas\n• Vermelhidão ou inchaço atrás da orelha\n• Bebês com menos de 6 meses\n\nE um cuidado importante: não pingue nada no ouvido sem orientação médica.\n\nSalve este post. Comente OUVIDO para agendar.\n\nFonte: American Academy of Pediatrics — The Diagnosis and Management of Acute Otitis Media (2013); Sociedade Brasileira de Pediatria.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #otite #doordeouvido #otitemedia #pediatria #otorrinopediatrico",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "m09-clinica",
+      "tipo": "feed",
+      "imagens": [
+        "M09-Clinica.jpg"
+      ],
+      "legenda": "Santa Catharina Clínica Otorrinolaringológica: cuidado especializado em ouvido, nariz e garganta, perto de você.\n\nAtendemos crianças e adultos de Porto Seguro, Arraial d'Ajuda, Trancoso, Santa Cruz Cabrália, Eunápolis e de todo o extremo sul da Bahia.\n\nComente AGENDA ou use o link na bio.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #clinicaotorrino #eunapolis #santacruzcabralia #teixeiradefreitas",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "r01-boca-aberta",
+      "tipo": "reel",
+      "imagens": [
+        "R01-Boca-aberta.mp4"
+      ],
+      "legenda": "Seu filho dorme de boca aberta? 😴\n\nFique atento se ele ronca 3 ou mais noites por semana, faz pausas ou engasga dormindo, respira pela boca, tem sono agitado ou acorda cansado. Pode ser sinal de amígdalas e adenoide aumentadas — quem avalia é o otorrinolaringologista.\n\nComente SONO e enviamos o link de agendamento no direct.\n\nFonte: American Academy of Pediatrics (2012); ABORL-CCF.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nSanta Catharina Clínica Otorrinolaringológica · Porto Seguro – BA\n📅 Agendamento: {CONTATO}\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #respiracaobucal #roncoinfantil #maternidade #otorrinopediatrico",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "s01-ronco",
+      "tipo": "story",
+      "imagens": [
+        "S01-Ronco.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "s02-agende",
+      "tipo": "story",
+      "imagens": [
+        "S02-Agende.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "s03-orelhinha",
+      "tipo": "story",
+      "imagens": [
+        "S03-Orelhinha.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    }
+  ]
+}

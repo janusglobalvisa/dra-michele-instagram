@@ -1,0 +1,83 @@
+# Instagram da Dra. Michele Themis — guia da rotina
+
+Santa Catharina Clínica Otorrinolaringológica · Porto Seguro – BA
+**Dra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209** (UF "BA" a confirmar)
+
+## 1. Identidade visual
+| Elemento | Uso |
+|---|---|
+| Ameixa `#A04275` | cor da logomarca; destaques e palavra-chave no fundo claro |
+| Vinho `#3B1530` | fundo escuro (gradiente sutil) e texto no fundo claro |
+| Pérola `#FBF7F4` | fundo claro |
+| Rosé `#E7B8CF` | destaques no fundo escuro |
+| Cormorant Garamond | títulos (uma palavra em itálico de destaque) |
+| Jost | textos, rótulos em caixa alta espaçada (eco do "SANTA CATHARINA" do logo) |
+| Montanha do logo | marca-d'água discreta em todas as peças |
+
+- Fundos claro e escuro **alternados** → o perfil forma um tabuleiro elegante e reconhecível.
+- **Toda peça** tem rodapé com nome, especialidade, CRM e RQE (exigência do CFM) e, quando é conteúdo
+  de saúde, a **fonte** (sociedade médica ou diretriz).
+- Arquivos: `marca/` (logo em vetor ameixa e branco), `fonte/pecas.py` (textos) → `fonte/render.js` (imagens).
+
+## 2. Regras de conteúdo (Resolução CFM 2.336/2023)
+1. Sempre nome + CRM com UF + RQE da especialidade.
+2. Conteúdo educativo baseado em sociedades médicas (ABORL-CCF, SBP, ASBAI, AAO-HNS, AAP, Ministério da Saúde), com a fonte na peça e na legenda.
+3. Nunca prometer resultado, nunca usar "o melhor/a melhor", nunca preço, desconto ou sorteio de consulta.
+4. Antes e depois, fotos de pacientes e depoimentos: só com autorização escrita e dentro das regras do CFM — por padrão, não usamos.
+5. O posicionamento como referência regional vem de **frequência + qualidade + currículo comprovado** (formação, congressos, títulos), não de autoelogio.
+6. Legenda sempre com "Conteúdo informativo; não substitui a consulta médica."
+7. Cada peça termina com uma palavra-chave para comentar (SONO, OUVIDO, NARIZ, CIRURGIA, ORELHINHA, AGENDA).
+
+## 3. Rotina semanal
+| Dia | Formato | Pilar |
+|---|---|---|
+| Segunda | Feed (carrossel) | Otorrino pediátrica |
+| Quarta | Feed | Saúde do dia a dia / sazonal (verão, praia, voo, mergulho, gripe) |
+| Quinta | Reel | Sinais de alerta, mito × verdade |
+| Sexta | Feed | Autoridade (formação, congressos, cirurgia) ou clínica/agendamento |
+| Seg a sex | 1–2 Stories | chamada para o post do dia, "você sabia?", agendamento |
+
+Proporção do mês: 40% pediatria · 30% dia a dia · 20% autoridade · 10% clínica/agendamento.
+
+## 4. Primeira leva (pronta, aguardando aprovação)
+| Ordem | Peça | Tipo |
+|---|---|---|
+| 1 | M01 Apresentação | feed |
+| 2 | M02 Ronco na infância (5 lâminas) | carrossel |
+| 3 | M04 Ouvido de nadador (verão) | feed |
+| 4 | R01 Boca aberta | reel |
+| 5 | M03 Mito: cotonete | feed |
+| 6 | M05 Teste da orelhinha | feed |
+| 7 | M06 Amígdalas e adenoide (4 lâminas) | carrossel |
+| 8 | M07 Rinite | feed |
+| 9 | M08 Dor de ouvido na criança | feed |
+| 10 | M09 Clínica / regiões atendidas | feed |
+| — | S01 Ronco · S02 Agende · S03 Orelhinha | stories |
+
+Próximas pautas: currículo e formação no exterior (com foto), "o que esperar da cirurgia do seu filho",
+zumbido, labirintite/tontura, perda auditiva no idoso, voz e rouquidão, sinusite × resfriado, ouvido em
+viagem de avião, mergulho e barotrauma, corpo estranho no nariz/ouvido da criança, freio da língua.
+
+## 5. Respostas automáticas (rascunho para aprovação)
+Só para comentários com palavra-chave. Nunca dar diagnóstico, nunca falar de preço, prazo ou convênio.
+
+**Resposta pública no comentário:**
+> Olá! Enviamos as informações de agendamento no seu direct. 💜
+
+**Direct:**
+> Olá! Obrigada pelo interesse. Para agendar sua consulta com a Dra. Michele Themis (Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209):
+> 📅 {CONTATO}
+> Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado.
+
+**Perguntas clínicas no direct** (ex.: "meu filho está com dor de ouvido, o que dou?"): não são respondidas
+automaticamente; a rotina avisa a clínica com resumo e sugestão de resposta. Sinais de urgência (falta de
+ar, sangramento, febre alta em bebê) → orientar pronto-socorro.
+
+## 6. Pendências para ativar
+- [ ] Link de agendamento e/ou telefone/WhatsApp (vão no `{CONTATO}` das legendas e do direct).
+- [ ] Confirmar UF do CRM (BA).
+- [ ] @ do Instagram, conta **Profissional (Empresa ou Criador)** ligada a uma Página do Facebook,
+      e acesso de administrador para o Mario (ou token da conta) — hoje o acesso conectado não enxerga essa conta.
+- [ ] Currículo resumido (formação, especializações e congressos no exterior, sociedades) para as peças de autoridade.
+- [ ] 5–10 fotos profissionais da Dra. e da clínica (aumentam muito o reconhecimento).
+- [ ] Endereço da clínica e cidades onde atende.
