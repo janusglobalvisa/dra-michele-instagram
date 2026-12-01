@@ -114,58 +114,57 @@ ar, sangramento, febre alta em bebê) → orientar pronto-socorro.
   sempre como "especialização/pós-graduação em …" com a instituição — nunca como "especialista em cirurgia
   plástica". Conteúdo de estética facial: só educativo, sem antes/depois e sem promessa de resultado.
 
-## 8. Programação dez/2026 – jan/2027 (leva 2)
-Cada item da `fila.json` tem `data`. A tarefa agendada (todo dia útil, 18h47 Brasília) roda
-`python3 publicar.py --hoje` e publica só o que estiver **pendente** com a data do dia.
-Itens novos entram como **rascunho** e só são publicados depois de aprovados (status → `pendente`).
-Em todo dia de post de feed ou Reel sai também um Story automático de chamada (`T-*`).
+## 8. Programação dez/2026 – jan/2027
+Cada item da `fila.json` tem `data`. A tarefa agendada (todos os dias, 18h47 Brasília) roda
+`python3 publicar.py --hoje` e publica só o que estiver **pendente** com a data do dia. Itens novos entram como **rascunho**.
+Em 01/12 o cronograma foi adiantado 1 dia (a apresentação saiu em 30/11 como teste). Ritmo atual: feed dom/ter/qui,
+Reel qua, Story seg — exceto datas fixas (Natal 24–25/12, Réveillon 31/12, Ano-Novo 01/01). Todo dia de feed/Reel tem Story de chamada (`t-*`).
 
-| Data | Feed (seg/qua/sex) | Reel (qui) | Story (ter) |
+| Data | Feed | Reel | Story |
 |---|---|---|---|
-| 01/12 ter | Apresentação ✅ | | Prazer |
-| 02/12 qua | Currículo | | |
-| 03/12 qui | | Boca aberta | |
-| 04/12 sex | Ronco infantil | | |
-| 07/12 seg | Ouvido de nadador | | |
-| 08/12 ter | Corpos estranhos retirados (carrossel, fotos reais) — aprovado | | Onde estamos |
-| 09/12 qua | Mito do cotonete | | |
-| 10/12 qui | | Sinais de perda auditiva (Dia da Pessoa com Deficiência, 3/12) | |
-| 11/12 sex | Natal seguro: brinquedos e baterias | | |
-| 14/12 seg | Teste da orelhinha | | |
-| 15/12 ter | | | Agende |
-| 16/12 qua | Amígdalas e adenoide | | |
-| 17/12 qui | | Avião com crianças | |
-| 18/12 sex | Viagem de avião sem dor de ouvido | | |
-| 21/12 seg | Formação contínua | | |
-| 22/12 ter | | | Bateria de botão |
-| 23/12 qua | Voz nas festas | | |
-| 24/12 qui | | Feliz Natal | |
-| 25/12 sex | Feliz Natal | | |
-| 28/12 seg | Som alto e fones | | |
-| 29/12 ter | | | Abafador nos fogos |
-| 30/12 qua | Fogos e audição | | |
-| 31/12 qui | | Fogos: proteja os ouvidos | |
-| 01/01 sex | Feliz 2027 | | |
-| 04/01 seg | Janeiro Branco: zumbido e emoções | | |
-| 05/01 ter | Exame com câmera: como o otorrino encontra o objeto (carrossel) — aprovado | | Janeiro Branco |
-| 06/01 qua | Rinite | | |
-| 07/01 qui | | Sangramento nasal | |
-| 08/01 sex | Mergulho nos recifes | | |
-| 11/01 seg | Dor de ouvido na criança | | |
-| 12/01 ter | Inseto no ouvido (carrossel, fotos reais) — aprovado | | Teste da orelhinha |
-| 13/01 qua | Resfriado ou sinusite? | | |
-| 14/01 qui | | Zumbido (Janeiro Branco) | |
-| 15/01 sex | A clínica | | |
-| 18/01 seg | Sangramento no nariz | | |
-| 19/01 ter | | | Pede para repetir? |
-| 20/01 qua | Teste da linguinha | | |
-| 21/01 qui | | Mergulho | |
-| 22/01 sex | Ouvir, respirar e falar bem | | |
-| 25/01 seg | Perda auditiva no idoso | | |
-| 26/01 ter | | | Seu filho ronca? |
-| 27/01 qua | Nem toda tontura é labirintite | | |
-| 28/01 qui | | 3 mitos do ouvido | |
-| 29/01 sex | Volta às aulas: audição | | |
+| 01/12 ter | m01-apresentacao ✅, m12-curriculo |  | s04-prazer |
+| 02/12 qua |  | r01-boca-aberta |  |
+| 03/12 qui | m02-ronco-infantil |  |  |
+| 06/12 dom | m04-ouvido-de-nadador |  |  |
+| 07/12 seg | m13-corpos-estranhos |  | s05-onde-estamos |
+| 08/12 ter | m03-mito-cotonete |  |  |
+| 09/12 qua |  | r02-sinais-perda-auditiva |  |
+| 10/12 qui | n01-natal-seguro |  |  |
+| 13/12 dom | m05-teste-da-orelhinha |  |  |
+| 14/12 seg |  |  | s02-agende |
+| 15/12 ter | m06-amigdalas-adenoide |  |  |
+| 16/12 qua |  | r04-aviao-com-criancas |  |
+| 17/12 qui | n02-aviao |  |  |
+| 20/12 dom | m11-formacao |  |  |
+| 21/12 seg |  |  | s06-bateria |
+| 22/12 ter | n03-voz-nas-festas |  |  |
+| 24/12 qui |  | r05-feliz-natal |  |
+| 25/12 sex | n04-feliz-natal |  |  |
+| 27/12 dom | n05-som-alto |  |  |
+| 28/12 seg |  |  | s07-abafador |
+| 29/12 ter | n06-fogos |  |  |
+| 31/12 qui |  | r06-fogos |  |
+| 01/01 sex | n07-feliz-2027 |  |  |
+| 03/01 dom | n08-janeiro-branco |  |  |
+| 04/01 seg | m14-exame-camera |  | s08-janeiro-branco |
+| 05/01 ter | m07-rinite |  |  |
+| 06/01 qua |  | r07-sangramento-nasal |  |
+| 07/01 qui | n09-mergulho |  |  |
+| 10/01 dom | m08-dor-de-ouvido |  |  |
+| 11/01 seg | m15-inseto-no-ouvido |  | s03-orelhinha |
+| 12/01 ter | n10-sinusite |  |  |
+| 13/01 qua |  | r08-zumbido |  |
+| 14/01 qui | m09-clinica |  |  |
+| 17/01 dom | n11-sangramento-nasal |  |  |
+| 18/01 seg |  |  | s09-repetir |
+| 19/01 ter | n12-teste-da-linguinha |  |  |
+| 20/01 qua |  | r09-mergulho |  |
+| 21/01 qui | m10-ouvir-respirar |  |  |
+| 24/01 dom | n13-audicao-no-idoso |  |  |
+| 25/01 seg |  |  | s01-ronco |
+| 26/01 ter | n14-tontura |  |  |
+| 27/01 qua |  | r03-mitos-do-ouvido |  |
+| 28/01 qui | n15-volta-as-aulas |  |  |
 
 ## 9. Datas para as próximas levas
 Sempre confirmar a data exata do ano antes de usar. Nunca inventar "dia do otorrino" ou datas sem fonte.
