@@ -76,6 +76,8 @@ Só para comentários com palavra-chave. Nunca dar diagnóstico, nunca falar de 
 > ☎️ Telefone: (73) 98861-2201
 > Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado.
 
+(A pedido da clínica, as mensagens automáticas não usam a frase "em caso de urgência, procure o pronto-socorro".)
+
 **Perguntas sobre valor, convênio, plano, horário ou agendamento** (sem palavra-chave): resposta pública automática, só com o contato:
 > Olá! Para informações sobre valores, convênios e agendamento, fale com a nossa equipe pelo WhatsApp (73) 98874-0491 ou pelo telefone (73) 98861-2201. 💜
 

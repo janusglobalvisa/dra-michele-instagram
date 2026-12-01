@@ -25,8 +25,7 @@ DIRECT = ('Olá! Obrigada pelo interesse. 💜\n\nPara agendar sua consulta com 
           '(Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209):\n'
           '📅 Site: dramichelethemis.com\n💬 WhatsApp: (73) 98874-0491\n☎️ Telefone: (73) 98861-2201\n\n'
           'Clínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA.\n\n'
-          'Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado. '
-          'Em caso de urgência, procure o pronto-socorro.')
+          'Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado.')
 PUBLICA_INFO = ('Olá! Para informações sobre valores, convênios e agendamento, fale com a nossa equipe '
                 'pelo WhatsApp (73) 98874-0491 ou pelo telefone (73) 98861-2201. 💜')
 # perguntas administrativas (valor, convênio, horário, agendamento): resposta automática só com o contato
