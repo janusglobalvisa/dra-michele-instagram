@@ -166,6 +166,12 @@ Reel qua, Story seg — exceto datas fixas (Natal 24–25/12, Réveillon 31/12, 
 | 27/01 qua |  | r03-mitos-do-ouvido |  |
 | 28/01 qui | n15-volta-as-aulas |  |  |
 
+## 8b. Recesso 18/12/2026 – 04/01/2027 (retorno 05/01/2027)
+- 14/12 seg: post de feed "Recesso de fim de ano" + Story de chamada · 17/12 qui: Story "Recesso começa amanhã"
+- 21/12 seg: Story "Boas festas — estamos em recesso" · 04/01 seg: Story "Voltamos amanhã"
+- Respostas automáticas (direct e perguntas de valor/convênio) ganham o aviso do recesso de 18/12 a 04/01.
+- Os posts educativos continuam saindo durante o recesso.
+
 ## 9. Datas para as próximas levas
 Sempre confirmar a data exata do ano antes de usar. Nunca inventar "dia do otorrino" ou datas sem fonte.
 - Carnaval (09/02/2027): voz, som alto, ouvido no carnaval de rua; volta às aulas (fevereiro).

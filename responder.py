@@ -33,6 +33,17 @@ PUBLICA_INFO = ('Olá! Para informações sobre valores, convênios e agendament
 INFO = re.compile(r'\b(valor(es)?|pre[cç]os?|quanto (custa|[eé]|fica|sai)|custa|conv[eê]nios?|planos?( de sa[uú]de)?|'
                   r'particular|unimed|hapvida|bradesco|sulam[eé]rica|cassi|aceita|atende[m]? (pelo|por|plano|conv)|'
                   r'hor[aá]rios?|marcar|agendar|agendamento|telefone|whats(app)?|zap)\b', re.I)
+RECESSO = ('2026-12-18', '2027-01-04')
+AVISO_RECESSO = ('\n\n🎄 Estamos em recesso de 18/12/2026 a 04/01/2027; os atendimentos retornam em 05/01/2027. '
+                 'Você já pode agendar pelo site. Em caso de urgência, procure o pronto-socorro.')
+
+
+def em_recesso():
+    from zoneinfo import ZoneInfo
+    hoje = datetime.now(ZoneInfo('America/Sao_Paulo')).date().isoformat()
+    return RECESSO[0] <= hoje <= RECESSO[1]
+
+
 PERGUNTA = re.compile(r'\?|\b(como|onde|qual|quando|pode|posso|devo|normal)\b', re.I)
 
 
@@ -97,6 +108,11 @@ def agradecer_marcacoes(teste):
 
 
 def main():
+    global DIRECT, PUBLICA_INFO, PUBLICA_SEM_DM
+    if em_recesso():
+        DIRECT += AVISO_RECESSO
+        PUBLICA_INFO += ' (Recesso até 04/01; retorno em 05/01.)'
+        PUBLICA_SEM_DM += ' (Recesso até 04/01; retorno em 05/01.)'
     teste = '--teste' in sys.argv
     agradecidos, sem_agradecer = agradecer_marcacoes(teste)
     token_pagina = None

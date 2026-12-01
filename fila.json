@@ -294,6 +294,19 @@
       "data": "2026-12-13"
     },
     {
+      "id": "n16-recesso",
+      "tipo": "feed",
+      "imagens": [
+        "N16-Recesso.jpg"
+      ],
+      "legenda": "Recesso de fim de ano 🎄\n\nA Clínica Otorrinolaringológica Santa Catharina não atenderá de 18 de dezembro de 2026 a 4 de janeiro de 2027. Os atendimentos retornam em 5 de janeiro de 2027.\n\nAproveite para já agendar a sua consulta de janeiro pelo site dramichelethemis.com.\n\n⚠️ Em caso de urgência durante o recesso, procure o pronto-socorro.\n\nDesejamos a todos boas festas, com muita saúde! 💜\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#recesso #boasfestas #portoseguro #otorrino",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-14"
+    },
+    {
       "id": "s02-agende",
       "tipo": "story",
       "imagens": [
@@ -301,6 +314,19 @@
       ],
       "legenda": "",
       "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-14"
+    },
+    {
+      "id": "t-n16-recesso",
+      "tipo": "story",
+      "imagens": [
+        "T-N16-Recesso.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
       "publicado_em": null,
       "permalink": null,
       "erro": null,
@@ -388,6 +414,19 @@
       "data": "2026-12-17"
     },
     {
+      "id": "s10-recesso-amanha",
+      "tipo": "story",
+      "imagens": [
+        "S10-Recesso-amanha.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-17"
+    },
+    {
       "id": "m11-formacao",
       "tipo": "feed",
       "imagens": [
@@ -421,6 +460,19 @@
       ],
       "legenda": "",
       "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "s11-boas-festas",
+      "tipo": "story",
+      "imagens": [
+        "S11-Boas-festas.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
       "publicado_em": null,
       "permalink": null,
       "erro": null,
@@ -684,6 +736,19 @@
       ],
       "legenda": "",
       "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-04"
+    },
+    {
+      "id": "s12-voltamos-amanha",
+      "tipo": "story",
+      "imagens": [
+        "S12-Voltamos-amanha.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
       "publicado_em": null,
       "permalink": null,
       "erro": null,
