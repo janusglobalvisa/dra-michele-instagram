@@ -87,7 +87,9 @@ ar, sangramento, febre alta em bebê) → orientar pronto-socorro.
       Página do Facebook "Clínica Dra Michele Th…". Em 30/11/2026: 14 posts, 1.140 seguidores.
       Bio atual cita: Otorrino adulto e infantil, Rinoplastia, Voz e Canto, Fono, Psicologia, Canto, Fisio;
       link de agendamento Doctoralia (www.doctoralia.com.br/z/OUOEtk).
-- [ ] Conta **Profissional (Empresa ou Criador)** ligada a uma Página do Facebook,
+- [x] API conectada em 01/12/2026: app "Clínica santa catarina" (portfólio Consultório Dra Michele Themis),
+      token salvo no ambiente "COSC Dra Michele Themis" (graph.facebook.com), IG id 17841460703217260.
+- [ ] (antigo) Conta **Profissional (Empresa ou Criador)** ligada a uma Página do Facebook,
       e acesso de administrador para o Mario (ou token da conta) — hoje o acesso conectado não enxerga essa conta.
 - [x] Currículo (carrossel M12). Ver seção 7.
 - [x] 2 fotos no consultório (em `fotos/`). Desejável: mais 5–10 (fachada, recepção, sala de exames, com jaleco, em congresso).
