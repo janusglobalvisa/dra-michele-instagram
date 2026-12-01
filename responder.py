@@ -67,8 +67,38 @@ def comentarios_recentes(dias=7):
             yield m, c, ja
 
 
+AGRADECIMENTO = 'Obrigada pelo carinho e pela confiança! 💜 Foi um prazer cuidar de você. — Dra. Michele Themis e equipe'
+
+
+def agradecer_marcacoes(teste):
+    """Uma vez por dia (execução das 20h, Brasília): agradece posts das últimas 24 h que marcaram a clínica.
+    A janela de 24 h evita agradecer duas vezes sem guardar nenhum dado de pacientes."""
+    from zoneinfo import ZoneInfo
+    agora = datetime.now(timezone.utc)
+    if not teste and datetime.now(ZoneInfo('America/Sao_Paulo')).hour != 20:
+        return 0, []
+    feitos, falhas = 0, []
+    midias = api('GET', f'{IG}/tags', {'fields': 'id,timestamp,permalink', 'limit': 25}).get('data', [])
+    for m in midias:
+        quando = datetime.strptime(m['timestamp'], '%Y-%m-%dT%H:%M:%S%z')
+        if agora - quando > timedelta(hours=24):
+            continue
+        if teste:
+            print(f"[TESTE] agradeceria marcação em {m.get('permalink')}")
+            feitos += 1
+            continue
+        try:
+            api('POST', f'{IG}/mentions', {'media_id': m['id'], 'message': AGRADECIMENTO})
+            feitos += 1
+            print(f"AGRADECIDO: {m.get('permalink')}")
+        except Exception as e:
+            falhas.append(f"- {m.get('permalink')} (agradecer manualmente: {str(e)[:120]})")
+    return feitos, falhas
+
+
 def main():
     teste = '--teste' in sys.argv
+    agradecidos, sem_agradecer = agradecer_marcacoes(teste)
     token_pagina = None
     respondidos, perguntas, erros = 0, [], []
     for m, c, ja in comentarios_recentes():
@@ -111,7 +141,10 @@ def main():
             print(f"RESPONDIDO ({chave}{', direct' if dm_ok else ', sem direct'}): {m['permalink']}")
         except Exception as e:
             erros.append(f'resposta pública falhou ({chave}): {str(e)[:160]}')
-    print(f'RESUMO: {respondidos} comentário(s) com palavra-chave respondido(s).')
+    print(f'RESUMO: {respondidos} comentário(s) respondido(s); {agradecidos} marcação(ões) agradecida(s).')
+    if sem_agradecer:
+        print('MARCAÇÕES NÃO AGRADECIDAS AUTOMATICAMENTE:')
+        print('\n'.join(sem_agradecer))
     if perguntas:
         print('PERGUNTAS SEM PALAVRA-CHAVE (responder manualmente, sem preço/diagnóstico):')
         print('\n'.join(perguntas))

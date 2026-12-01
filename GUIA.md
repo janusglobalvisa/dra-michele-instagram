@@ -79,6 +79,11 @@ Só para comentários com palavra-chave. Nunca dar diagnóstico, nunca falar de 
 **Perguntas sobre valor, convênio, plano, horário ou agendamento** (sem palavra-chave): resposta pública automática, só com o contato:
 > Olá! Para informações sobre valores, convênios e agendamento, fale com a nossa equipe pelo WhatsApp (73) 98874-0491 ou pelo telefone (73) 98861-2201. 💜
 
+**Marcações** (posts de pacientes que marcam a clínica, últimas 24 h, na execução das 20h13): comentário automático
+> Obrigada pelo carinho e pela confiança! 💜 Foi um prazer cuidar de você. — Dra. Michele Themis e equipe
+
+Stories em que a clínica é marcada não são repostados automaticamente (a API não permite).
+
 **Perguntas clínicas no direct** (ex.: "meu filho está com dor de ouvido, o que dou?"): não são respondidas
 automaticamente; a rotina avisa a clínica com resumo e sugestão de resposta. Sinais de urgência (falta de
 ar, sangramento, febre alta em bebê) → orientar pronto-socorro.
@@ -122,7 +127,7 @@ Em todo dia de post de feed ou Reel sai também um Story automático de chamada 
 | 03/12 qui | | Boca aberta | |
 | 04/12 sex | Ronco infantil | | |
 | 07/12 seg | Ouvido de nadador | | |
-| 08/12 ter | Corpos estranhos retirados (carrossel, fotos reais) — RASCUNHO | | Onde estamos |
+| 08/12 ter | Corpos estranhos retirados (carrossel, fotos reais) — aprovado | | Onde estamos |
 | 09/12 qua | Mito do cotonete | | |
 | 10/12 qui | | Sinais de perda auditiva (Dia da Pessoa com Deficiência, 3/12) | |
 | 11/12 sex | Natal seguro: brinquedos e baterias | | |
@@ -142,12 +147,12 @@ Em todo dia de post de feed ou Reel sai também um Story automático de chamada 
 | 31/12 qui | | Fogos: proteja os ouvidos | |
 | 01/01 sex | Feliz 2027 | | |
 | 04/01 seg | Janeiro Branco: zumbido e emoções | | |
-| 05/01 ter | Exame com câmera: como o otorrino encontra o objeto (carrossel) — RASCUNHO | | Janeiro Branco |
+| 05/01 ter | Exame com câmera: como o otorrino encontra o objeto (carrossel) — aprovado | | Janeiro Branco |
 | 06/01 qua | Rinite | | |
 | 07/01 qui | | Sangramento nasal | |
 | 08/01 sex | Mergulho nos recifes | | |
 | 11/01 seg | Dor de ouvido na criança | | |
-| 12/01 ter | Inseto no ouvido (carrossel, fotos reais) — RASCUNHO | | Teste da orelhinha |
+| 12/01 ter | Inseto no ouvido (carrossel, fotos reais) — aprovado | | Teste da orelhinha |
 | 13/01 qua | Resfriado ou sinusite? | | |
 | 14/01 qui | | Zumbido (Janeiro Branco) | |
 | 15/01 sex | A clínica | | |
