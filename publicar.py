@@ -68,8 +68,9 @@ def url_publica(url):
 def publicar(fila, post):
     cfg, ig = fila['config'], fila['config']['ig_user_id']
     tipo = post.get('tipo')
-    if tipo in ('feed', 'carrossel') and ('{CONTATO}' in post['legenda'] or 'Conteúdo informativo' not in post['legenda']):
-        raise RuntimeError('Legenda incompleta (contato ou aviso "Conteúdo informativo" ausente).')
+    leg = post['legenda']
+    if tipo in ('feed', 'carrossel') and ('{CONTATO}' in leg or ('Fonte:' in leg and 'Conteúdo informativo' not in leg)):
+        raise RuntimeError('Legenda incompleta (contato ou aviso "Conteúdo informativo" ausente em post de saúde).')
     if tipo == 'reel':
         url = cfg['video_base_url'] + post['imagens'][0]
         url_publica(url)
