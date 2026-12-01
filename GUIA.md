@@ -147,7 +147,7 @@ Em todo dia de post de feed ou Reel sai também um Story automático de chamada 
 | 07/01 qui | | Sangramento nasal | |
 | 08/01 sex | Mergulho nos recifes | | |
 | 11/01 seg | Dor de ouvido na criança | | |
-| 12/01 ter | | | Teste da orelhinha |
+| 12/01 ter | Inseto no ouvido (carrossel, fotos reais) — RASCUNHO | | Teste da orelhinha |
 | 13/01 qua | Resfriado ou sinusite? | | |
 | 14/01 qui | | Zumbido (Janeiro Branco) | |
 | 15/01 sex | A clínica | | |
@@ -182,3 +182,4 @@ Sempre confirmar a data exata do ano antes de usar. Nunca inventar "dia do otorr
 - Autorização escrita dos responsáveis fica no prontuário da clínica — nunca no repositório.
 - Recortar e remover EXIF antes de salvar em `fotos/` (repositório público). Originais nunca entram aqui.
 - Sem sangue/campo cirúrgico, sem antes/depois (CFM 2.336/2023).
+- Banco em `fotos/ce/` ainda não usado: feijao-2, conta-vermelha-2, milho, botao, espuma, semente-2, grao-2, bolinha-laranja (para Reel/posts futuros).

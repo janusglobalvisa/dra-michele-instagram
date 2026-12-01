@@ -50,4 +50,26 @@ LEVA3 = {
     <li>Objetos podem estar <b>nos dois lados</b> ou ser mais de um.</li>
     <li><b>Bateria de botão, falta de ar ou engasgo</b>: pronto-socorro imediatamente.</li></ul>
    <div class="cta"><span class="k">AGENDA</span> comente para receber o link</div>"""),
+
+ 'M15-Inseto-capa': dict(tema='escuro', eyebrow='Ouvido', contador='1 / 5', corpo="""
+   <img src="../../fotos/ce/endo-inseto-1.jpg" style="width:520px;height:520px;object-fit:cover;border-radius:50%;margin:0 0 40px;box-shadow:0 0 0 10px rgba(231,184,207,.25)">
+   <h1 style="font-size:88px">Inseto no ouvido: o que <em>fazer</em>?</h1>"""),
+ 'M15-Inseto-2': dict(tema='claro', eyebrow='Ouvido', contador='2 / 5', corpo="""
+   <h2>O que o exame <em>mostra</em></h2>""" + grade(['endo-inseto-2', 'endo-inseto-3']) +
+   """<p class="lead" style="margin-top:0;font-size:32px">Imagem real de exame com câmera: um inseto <b>preso no canal do ouvido</b>, bem perto do tímpano.</p>"""),
+ 'M15-Inseto-3': dict(tema='claro', eyebrow='Ouvido', contador='3 / 5', corpo="""
+   <h2>E o que foi <em>retirado</em></h2>
+   <img src="../../fotos/ce/besouro-regua.jpg" style="width:560px;height:560px;object-fit:cover;border-radius:22px;margin:6px 0 34px">
+   <p class="lead" style="margin-top:0;font-size:32px">Um besouro de cerca de <b>1 cm</b> — retirado inteiro, com visão direta e instrumentos adequados.</p>"""),
+ 'M15-Inseto-4': dict(tema='claro', eyebrow='Ouvido', contador='4 / 5', corpo="""
+   <h2>Baratas, besouros e até <em>carrapatos</em></h2>""" + grade(['inseto-3', 'carrapato', 'inseto-4', 'besouro-regua']) +
+   """<p class="lead" style="margin-top:0;font-size:32px">Acontece mais à noite, durante o sono — e em <b>crianças e adultos</b>.</p>"""),
+ 'M15-Inseto-5': dict(tema='escuro', eyebrow='Ouvido', contador='5 / 5', fonte='AAO-HNS — Foreign Bodies of the Ear (informação ao paciente); ABORL-CCF; Sociedade Brasileira de Pediatria.', corpo="""
+   <h2>O que <em>fazer</em></h2>
+   <ul class="pontos">
+    <li><b>Mantenha a calma</b> e não coloque cotonete, pinça ou o dedo no ouvido.</li>
+    <li><b>Não pingue nada</b> sem orientação médica.</li>
+    <li><b>Procure o otorrino</b> ou um pronto-atendimento o quanto antes.</li>
+    <li><b>Dor forte, sangramento ou tontura</b>: atendimento imediato.</li></ul>
+   <div class="cta"><span class="k">OUVIDO</span> comente para receber o link</div>"""),
 }
