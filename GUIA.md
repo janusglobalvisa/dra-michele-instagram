@@ -63,7 +63,7 @@ Próximas pautas: currículo e formação no exterior (com foto), "o que esperar
 zumbido, labirintite/tontura, perda auditiva no idoso, voz e rouquidão, sinusite × resfriado, ouvido em
 viagem de avião, mergulho e barotrauma, corpo estranho no nariz/ouvido da criança, freio da língua.
 
-## 5. Respostas automáticas (rascunho para aprovação)
+## 5. Respostas automáticas (ATIVAS desde 01/12/2026 — `responder.py`, tarefa "Instagram COSC · respostas" 8h13/15h13/20h13)
 Só para comentários com palavra-chave. Nunca dar diagnóstico, nunca falar de preço, prazo ou convênio.
 
 **Resposta pública no comentário:**

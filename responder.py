@@ -1,0 +1,105 @@
+"""Respostas automáticas a comentários com palavra-chave no Instagram @clinicacoscportoseguro.
+
+  python3 responder.py --teste    # mostra o que faria, não envia nada
+  python3 responder.py            # responde (comentário público + mensagem no direct)
+
+Regras (GUIA.md, seção 5): só comentários com palavra-chave, dos últimos 7 dias, ainda sem resposta da clínica.
+Textos fixos, sem diagnóstico, preço, prazo ou convênio. Nada sobre os comentários é gravado no repositório.
+Comentários sem palavra-chave que pareçam perguntas são apenas listados (resumo) para a clínica responder.
+"""
+import json, re, sys, urllib.parse, urllib.request, urllib.error
+from datetime import datetime, timedelta, timezone
+
+API = 'https://graph.facebook.com/v23.0/'
+IG = '17841460703217260'
+PAGINA = '138046352925681'
+CONTA = 'clinicacoscportoseguro'
+CHAVES = ['AGENDA', 'AGENDE', 'SONO', 'OUVIDO', 'NARIZ', 'VOZ', 'ZUMBIDO', 'TONTURA', 'LINGUINHA',
+          'ORELHINHA', 'CIRURGIA']
+CONTATO = 'dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201'
+
+PUBLICA_DM = 'Olá! Enviamos as informações de agendamento no seu direct. 💜'
+PUBLICA_SEM_DM = f'Olá! Para agendar sua consulta: {CONTATO} 💜'
+DIRECT = ('Olá! Obrigada pelo interesse. 💜\n\nPara agendar sua consulta com a Dra. Michele Themis '
+          '(Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209):\n'
+          '📅 Site: dramichelethemis.com\n💬 WhatsApp: (73) 98874-0491\n☎️ Telefone: (73) 98861-2201\n\n'
+          'Clínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA.\n\n'
+          'Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado. '
+          'Em caso de urgência, procure o pronto-socorro.')
+PERGUNTA = re.compile(r'\?|\b(valor|pre[cç]o|quanto|atende|conv[eê]nio|plano|hor[aá]rio|consulta|como|onde)\b', re.I)
+
+
+def api(metodo, caminho, params=None, token=None):
+    params = dict(params or {})
+    url = API + caminho
+    dados = None
+    if metodo == 'GET':
+        url += '?' + urllib.parse.urlencode(params)
+    else:
+        dados = urllib.parse.urlencode(params).encode()
+    req = urllib.request.Request(url, data=dados, method=metodo,
+                                 headers={'Authorization': f'Bearer {token or "proxy-injected"}'})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f'{metodo} {caminho} -> HTTP {e.code}: {e.read().decode()[:300]}')
+
+
+def comentarios_recentes(dias=7):
+    limite = datetime.now(timezone.utc) - timedelta(days=dias)
+    midias = api('GET', f'{IG}/media', {'fields': 'id,permalink,timestamp', 'limit': 25})['data']
+    for m in midias:
+        cs = api('GET', f"{m['id']}/comments",
+                 {'fields': 'id,text,timestamp,username,replies{username}', 'limit': 50}).get('data', [])
+        for c in cs:
+            quando = datetime.strptime(c['timestamp'], '%Y-%m-%dT%H:%M:%S%z')
+            if quando < limite or c.get('username') == CONTA:
+                continue
+            ja = any(r.get('username') == CONTA for r in c.get('replies', {}).get('data', []))
+            yield m, c, ja
+
+
+def main():
+    teste = '--teste' in sys.argv
+    token_pagina = None
+    respondidos, perguntas, erros = 0, [], []
+    for m, c, ja in comentarios_recentes():
+        texto = c.get('text', '')
+        chave = next((k for k in CHAVES if re.search(rf'\b{k}\b', texto, re.I)), None)
+        if not chave:
+            if not ja and PERGUNTA.search(texto):
+                perguntas.append(f"- {m['permalink']} : \"{texto[:140]}\"")
+            continue
+        if ja:
+            continue
+        if teste:
+            print(f"[TESTE] responderia ({chave}) em {m['permalink']}")
+            respondidos += 1
+            continue
+        dm_ok = False
+        try:
+            if token_pagina is None:
+                token_pagina = api('GET', PAGINA, {'fields': 'access_token'})['access_token']
+            api('POST', f'{PAGINA}/messages', {'recipient': json.dumps({'comment_id': c['id']}),
+                                                'message': json.dumps({'text': DIRECT})}, token=token_pagina)
+            dm_ok = True
+        except Exception as e:
+            erros.append(f'direct não enviado ({chave}): {str(e)[:160]}')
+        try:
+            api('POST', f"{c['id']}/replies", {'message': PUBLICA_DM if dm_ok else PUBLICA_SEM_DM})
+            respondidos += 1
+            print(f"RESPONDIDO ({chave}{', direct' if dm_ok else ', sem direct'}): {m['permalink']}")
+        except Exception as e:
+            erros.append(f'resposta pública falhou ({chave}): {str(e)[:160]}')
+    print(f'RESUMO: {respondidos} comentário(s) com palavra-chave respondido(s).')
+    if perguntas:
+        print('PERGUNTAS SEM PALAVRA-CHAVE (responder manualmente, sem preço/diagnóstico):')
+        print('\n'.join(perguntas))
+    if erros:
+        print('ERROS:\n' + '\n'.join(erros))
+        sys.exit(1)
+
+
+if __name__ == '__main__':
+    main()

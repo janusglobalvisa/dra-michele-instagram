@@ -15,6 +15,8 @@ Dra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209 (UF
 - `fonte/pecas.py` (textos e layout) → `node fonte/render.js` gera `posts/` (1080×1350) e `stories/` (1080×1920).
 - `publicar.py` — publica o próximo pendente: `python3 publicar.py --tipo feed|reel|story` ou `--checar`.
   Token injetado pelo proxy (ambiente "COSC Dra Michele Themis", host graph.facebook.com). IG id 17841460703217260.
+- `responder.py` — respostas automáticas a comentários com palavra-chave (público + direct), `--teste` não envia.
+  Perguntas sem palavra-chave só são listadas para a clínica. Nada de comentários/leads gravado no repositório.
 - Reels: HTML com `render(t)` em `fonte/html/`, gravado com `fonte/motor/rec.js` e montado com `fonte/motor/encode.sh` → `reels/`.
 
 ## Regras essenciais
