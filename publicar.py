@@ -4,6 +4,7 @@
   python3 publicar.py --tipo feed       # próximo post de feed (imagem ou carrossel)
   python3 publicar.py --tipo reel       # próximo Reel
   python3 publicar.py --tipo story      # próximo Story
+  python3 publicar.py --hoje            # tudo o que está "pendente" com data de hoje (America/Sao_Paulo)
 
 O token NÃO fica neste repositório: o ambiente "COSC Dra Michele Themis" injeta a credencial
 nas chamadas para graph.facebook.com. Para rodar em outro lugar, defina IG_TOKEN.
@@ -99,8 +100,44 @@ def publicar(fila, post):
     return api(fila, 'GET', mid, {'fields': 'permalink'}).get('permalink')
 
 
+def hoje(fila):
+    from zoneinfo import ZoneInfo
+    dia = datetime.now(ZoneInfo('America/Sao_Paulo')).date().isoformat()
+    ordem = {'feed': 0, 'carrossel': 0, 'reel': 1, 'story': 2}
+    do_dia = sorted([p for p in fila['posts'] if p.get('data') == dia], key=lambda p: ordem[p['tipo']])
+    erros = 0
+    for p in do_dia:
+        if p['status'] != 'pendente':
+            print(f"IGNORADO: {p['id']} está \"{p['status']}\" (só \"pendente\" é publicado)")
+            continue
+        try:
+            p['permalink'] = publicar(fila, p)
+            p['status'], p['erro'] = 'publicado', None
+            p['publicado_em'] = datetime.now(timezone.utc).isoformat(timespec='seconds')
+            print(f"PUBLICADO: {p['id']} -> {p['permalink']}")
+        except Exception as e:
+            p['status'], p['erro'] = 'erro', str(e)[:800]
+            print(f"ERRO: {p['id']}: {e}")
+            erros += 1
+        salvar(fila)
+    if not do_dia:
+        print(f'NADA_HOJE: nenhum item com data {dia}.')
+    atrasados = [p['id'] for p in fila['posts'] if p.get('data') and p['data'] < dia and p['status'] in ('pendente', 'erro')]
+    if atrasados:
+        print('ATRASADOS (não publicados automaticamente):', ', '.join(atrasados))
+    futuros = sorted({p['data'] for p in fila['posts'] if p.get('data') and p['data'] > dia and p['status'] == 'pendente'})
+    print(f"AGENDA: {len(futuros)} dias com publicação pendente; último: {futuros[-1] if futuros else '—'}")
+    rasc = [p['id'] for p in fila['posts'] if p['status'] == 'rascunho']
+    if rasc:
+        print(f'RASCUNHOS aguardando aprovação: {len(rasc)}')
+    if erros:
+        sys.exit(1)
+
+
 def main():
     fila = carregar()
+    if '--hoje' in sys.argv:
+        return hoje(fila)
     ig = fila['config']['ig_user_id']
     if '--checar' in sys.argv:
         print(api(fila, 'GET', ig, {'fields': 'username,media_count,followers_count'}))

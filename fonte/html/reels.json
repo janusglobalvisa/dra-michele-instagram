@@ -1,0 +1,34 @@
+{
+ "R02-Sinais-perda-auditiva": {
+  "dur": 21,
+  "cues": "4.6 6.4 8.2 10.0 16.6"
+ },
+ "R04-Aviao-com-criancas": {
+  "dur": 21,
+  "cues": "4.6 6.4 8.2 10.0 16.6"
+ },
+ "R05-Feliz-Natal": {
+  "dur": 12,
+  "cues": "7.6"
+ },
+ "R06-Fogos": {
+  "dur": 19,
+  "cues": "4.6 6.4 8.2 14.8"
+ },
+ "R07-Sangramento-nasal": {
+  "dur": 21,
+  "cues": "4.6 6.4 8.2 10.0 16.6"
+ },
+ "R08-Zumbido": {
+  "dur": 21,
+  "cues": "4.6 6.4 8.2 10.0 16.6"
+ },
+ "R09-Mergulho": {
+  "dur": 21,
+  "cues": "4.6 6.4 8.2 10.0 16.6"
+ },
+ "R03-Mitos-do-ouvido": {
+  "dur": 19,
+  "cues": "4.6 6.4 8.2 14.8"
+ }
+}

@@ -105,3 +105,70 @@ ar, sangramento, febre alta em bebê) → orientar pronto-socorro.
 - Cuidado CFM: a especialidade registrada é Otorrinolaringologia (RQE). Cursos e pós-graduações aparecem
   sempre como "especialização/pós-graduação em …" com a instituição — nunca como "especialista em cirurgia
   plástica". Conteúdo de estética facial: só educativo, sem antes/depois e sem promessa de resultado.
+
+## 8. Programação dez/2026 – jan/2027 (leva 2)
+Cada item da `fila.json` tem `data`. A tarefa agendada (todo dia útil, 18h47 Brasília) roda
+`python3 publicar.py --hoje` e publica só o que estiver **pendente** com a data do dia.
+Itens novos entram como **rascunho** e só são publicados depois de aprovados (status → `pendente`).
+Em todo dia de post de feed ou Reel sai também um Story automático de chamada (`T-*`).
+
+| Data | Feed (seg/qua/sex) | Reel (qui) | Story (ter) |
+|---|---|---|---|
+| 01/12 ter | Apresentação ✅ | | Prazer |
+| 02/12 qua | Currículo | | |
+| 03/12 qui | | Boca aberta | |
+| 04/12 sex | Ronco infantil | | |
+| 07/12 seg | Ouvido de nadador | | |
+| 08/12 ter | | | Onde estamos |
+| 09/12 qua | Mito do cotonete | | |
+| 10/12 qui | | Sinais de perda auditiva (Dia da Pessoa com Deficiência, 3/12) | |
+| 11/12 sex | Natal seguro: brinquedos e baterias | | |
+| 14/12 seg | Teste da orelhinha | | |
+| 15/12 ter | | | Agende |
+| 16/12 qua | Amígdalas e adenoide | | |
+| 17/12 qui | | Avião com crianças | |
+| 18/12 sex | Viagem de avião sem dor de ouvido | | |
+| 21/12 seg | Formação contínua | | |
+| 22/12 ter | | | Bateria de botão |
+| 23/12 qua | Voz nas festas | | |
+| 24/12 qui | | Feliz Natal | |
+| 25/12 sex | Feliz Natal | | |
+| 28/12 seg | Som alto e fones | | |
+| 29/12 ter | | | Abafador nos fogos |
+| 30/12 qua | Fogos e audição | | |
+| 31/12 qui | | Fogos: proteja os ouvidos | |
+| 01/01 sex | Feliz 2027 | | |
+| 04/01 seg | Janeiro Branco: zumbido e emoções | | |
+| 05/01 ter | | | Janeiro Branco |
+| 06/01 qua | Rinite | | |
+| 07/01 qui | | Sangramento nasal | |
+| 08/01 sex | Mergulho nos recifes | | |
+| 11/01 seg | Dor de ouvido na criança | | |
+| 12/01 ter | | | Teste da orelhinha |
+| 13/01 qua | Resfriado ou sinusite? | | |
+| 14/01 qui | | Zumbido (Janeiro Branco) | |
+| 15/01 sex | A clínica | | |
+| 18/01 seg | Sangramento no nariz | | |
+| 19/01 ter | | | Pede para repetir? |
+| 20/01 qua | Teste da linguinha | | |
+| 21/01 qui | | Mergulho | |
+| 22/01 sex | Ouvir, respirar e falar bem | | |
+| 25/01 seg | Perda auditiva no idoso | | |
+| 26/01 ter | | | Seu filho ronca? |
+| 27/01 qua | Nem toda tontura é labirintite | | |
+| 28/01 qui | | 3 mitos do ouvido | |
+| 29/01 sex | Volta às aulas: audição | | |
+
+## 9. Datas para as próximas levas
+Sempre confirmar a data exata do ano antes de usar. Nunca inventar "dia do otorrino" ou datas sem fonte.
+- Carnaval (09/02/2027): voz, som alto, ouvido no carnaval de rua; volta às aulas (fevereiro).
+- Dia Mundial da Audição — 3 de março (OMS).
+- Dia Mundial do Sono — sexta antes do equinócio de março (19/03/2027): ronco, apneia infantil e adulta.
+- Dia Mundial da Voz — 16 de abril.
+- Dia Internacional de Conscientização sobre o Ruído — última quarta-feira de abril.
+- Dia das Mães (2º domingo de maio); Dia Mundial sem Tabaco (31/05).
+- Julho Verde / Dia Mundial de Combate ao Câncer de Cabeça e Pescoço (27/07).
+- Dia Nacional de Combate ao Fumo (29/08).
+- Dia das Crianças (12/10) e Dia do Médico (18/10).
+- Dia Nacional de Prevenção e Combate à Surdez (10/11).
+- Sazonais da região: alta temporada e mergulho (dez–fev), inverno/rinite e gripes (mai–ago), Réveillon.

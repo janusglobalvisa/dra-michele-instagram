@@ -18,7 +18,21 @@
       "status": "publicado",
       "publicado_em": "2026-12-01T01:46:14+00:00",
       "permalink": "https://www.instagram.com/p/DgY1OITGkUg/",
-      "erro": null
+      "erro": null,
+      "data": "2026-12-01"
+    },
+    {
+      "id": "s04-prazer",
+      "tipo": "story",
+      "imagens": [
+        "S04-Prazer.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-01"
     },
     {
       "id": "m12-curriculo",
@@ -33,7 +47,47 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2026-12-02"
+    },
+    {
+      "id": "t-m12-curriculo-capa",
+      "tipo": "story",
+      "imagens": [
+        "T-M12-Curriculo-capa.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-02"
+    },
+    {
+      "id": "r01-boca-aberta",
+      "tipo": "reel",
+      "imagens": [
+        "R01-Boca-aberta.mp4"
+      ],
+      "legenda": "Seu filho dorme de boca aberta? 😴\n\nFique atento se ele ronca 3 ou mais noites por semana, faz pausas ou engasga dormindo, respira pela boca, tem sono agitado ou acorda cansado. Pode ser sinal de amígdalas e adenoide aumentadas — quem avalia é o otorrinolaringologista.\n\nComente SONO e enviamos o link de agendamento no direct.\n\nFonte: American Academy of Pediatrics (2012); ABORL-CCF.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #respiracaobucal #roncoinfantil #maternidade #otorrinopediatrico",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-03"
+    },
+    {
+      "id": "t-r01-boca-aberta",
+      "tipo": "story",
+      "imagens": [
+        "T-R01-Boca-aberta.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-03"
     },
     {
       "id": "m02-ronco-infantil",
@@ -49,19 +103,21 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2026-12-04"
     },
     {
-      "id": "m03-mito-cotonete",
-      "tipo": "feed",
+      "id": "t-m02-ronco-capa",
+      "tipo": "story",
       "imagens": [
-        "M03-Mito-cotonete.jpg"
+        "T-M02-Ronco-capa.jpg"
       ],
-      "legenda": "MITO: “cotonete limpa o ouvido”.\n\nA cera (cerúmen) protege o canal do ouvido e, na maioria das pessoas, sai sozinha. O cotonete empurra a cera para dentro, pode formar tampão e até machucar o canal ou o tímpano.\n\nO certo: limpar só a parte de fora, com a toalha, depois do banho. Sensação de ouvido tampado? Procure o otorrino.\n\nVocê sabia disso? Comente OUVIDO com sua dúvida.\n\nFonte: American Academy of Otolaryngology–Head and Neck Surgery (AAO-HNS) — Clinical Practice Guideline: Earwax/Cerumen Impaction (2017); ABORL-CCF.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #cotonete #ceradeouvido #saudeauditiva #mitoouverdade",
+      "legenda": "",
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2026-12-04"
     },
     {
       "id": "m04-ouvido-de-nadador",
@@ -73,7 +129,112 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2026-12-07"
+    },
+    {
+      "id": "t-m04-ouvido-de-nadador",
+      "tipo": "story",
+      "imagens": [
+        "T-M04-Ouvido-de-nadador.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-07"
+    },
+    {
+      "id": "s05-onde-estamos",
+      "tipo": "story",
+      "imagens": [
+        "S05-Onde-estamos.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-08"
+    },
+    {
+      "id": "m03-mito-cotonete",
+      "tipo": "feed",
+      "imagens": [
+        "M03-Mito-cotonete.jpg"
+      ],
+      "legenda": "MITO: “cotonete limpa o ouvido”.\n\nA cera (cerúmen) protege o canal do ouvido e, na maioria das pessoas, sai sozinha. O cotonete empurra a cera para dentro, pode formar tampão e até machucar o canal ou o tímpano.\n\nO certo: limpar só a parte de fora, com a toalha, depois do banho. Sensação de ouvido tampado? Procure o otorrino.\n\nVocê sabia disso? Comente OUVIDO com sua dúvida.\n\nFonte: American Academy of Otolaryngology–Head and Neck Surgery (AAO-HNS) — Clinical Practice Guideline: Earwax/Cerumen Impaction (2017); ABORL-CCF.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #cotonete #ceradeouvido #saudeauditiva #mitoouverdade",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-09"
+    },
+    {
+      "id": "t-m03-mito-cotonete",
+      "tipo": "story",
+      "imagens": [
+        "T-M03-Mito-cotonete.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-09"
+    },
+    {
+      "id": "r02-sinais-perda-auditiva",
+      "tipo": "reel",
+      "imagens": [
+        "R02-Sinais-perda-auditiva.mp4"
+      ],
+      "legenda": "Como perceber perda auditiva? Bebê que não se assusta com barulhos, criança que não atende quando chamada, TV sempre alta, dificuldade para conversar em lugares barulhentos. Perda auditiva tem tratamento — quanto antes, melhor.\n\nComente OUVIDO e enviamos o link de agendamento.\n\nFonte: OMS — Relatório Mundial sobre a Audição (2021); ABORL-CCF.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #saudeauditiva #perdaauditiva",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-10"
+    },
+    {
+      "id": "t-r02-sinais-perda-auditiva",
+      "tipo": "story",
+      "imagens": [
+        "T-R02-Sinais-perda-auditiva.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-10"
+    },
+    {
+      "id": "n01-natal-seguro",
+      "tipo": "feed",
+      "imagens": [
+        "N01-Natal-seguro.jpg"
+      ],
+      "legenda": "Natal chegando, brinquedos novos em casa — e atenção redobrada com os pequenos. 🎁\n\n• Peças pequenas, contas e grãos podem ir parar no nariz ou no ouvido das crianças\n• Bateria de botão (de controles, brinquedos e relógios) engolida ou colocada no nariz ou ouvido é EMERGÊNCIA: vá direto ao pronto-socorro\n• Não tente retirar o objeto sozinho: ele pode ir mais para dentro\n• Secreção com mau cheiro saindo de uma narina só pode ser sinal de objeto esquecido no nariz\n\nCompartilhe com quem tem crianças em casa. Comente AGENDA para receber o link de agendamento.\n\nFonte: Sociedade Brasileira de Pediatria — alertas sobre ingestão de baterias de botão; ABORL-CCF.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #natal #segurancainfantil #maternidade #otorrinopediatrico",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-11"
+    },
+    {
+      "id": "t-n01-natal-seguro",
+      "tipo": "story",
+      "imagens": [
+        "T-N01-Natal-seguro.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-11"
     },
     {
       "id": "m05-teste-da-orelhinha",
@@ -85,7 +246,34 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2026-12-14"
+    },
+    {
+      "id": "t-m05-teste-da-orelhinha",
+      "tipo": "story",
+      "imagens": [
+        "T-M05-Teste-da-orelhinha.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-14"
+    },
+    {
+      "id": "s02-agende",
+      "tipo": "story",
+      "imagens": [
+        "S02-Agende.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-15"
     },
     {
       "id": "m06-amigdalas-adenoide",
@@ -100,55 +288,73 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2026-12-16"
     },
     {
-      "id": "m07-rinite",
-      "tipo": "feed",
+      "id": "t-m06-amigdalas-capa",
+      "tipo": "story",
       "imagens": [
-        "M07-Rinite.jpg"
+        "T-M06-Amigdalas-capa.jpg"
       ],
-      "legenda": "Nariz entupido o ano todo? Pode ser rinite alérgica.\n\nCuidados que ajudam:\n→ Lavagem nasal com soro fisiológico\n→ Menos ácaros: capas no colchão, roupa de cama lavada com frequência, menos tapetes e pelúcias no quarto\n→ Atenção ao descongestionante nasal de farmácia: o uso prolongado pode piorar a obstrução (efeito rebote)\n→ Sintomas persistentes merecem avaliação — o tratamento é individual\n\nComente NARIZ e enviamos o link de agendamento.\n\nFonte: IV Consenso Brasileiro sobre Rinites — ASBAI, ABORL-CCF e SBP (2017).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #rinite #rinitealergica #narizentupido #lavagemnasal",
+      "legenda": "",
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2026-12-16"
     },
     {
-      "id": "m08-dor-de-ouvido",
-      "tipo": "feed",
+      "id": "r04-aviao-com-criancas",
+      "tipo": "reel",
       "imagens": [
-        "M08-Dor-de-ouvido.jpg"
+        "R04-Aviao-com-criancas.mp4"
       ],
-      "legenda": "Dor de ouvido na criança: quando procurar o otorrino?\n\n• Febre alta ou dor intensa\n• Secreção saindo do ouvido\n• Dor que não melhora em 48 horas\n• Vermelhidão ou inchaço atrás da orelha\n• Bebês com menos de 6 meses\n\nE um cuidado importante: não pingue nada no ouvido sem orientação médica.\n\nSalve este post. Comente OUVIDO para agendar.\n\nFonte: American Academy of Pediatrics — The Diagnosis and Management of Acute Otitis Media (2013); Sociedade Brasileira de Pediatria.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #otite #doordeouvido #otitemedia #pediatria #otorrinopediatrico",
-      "status": "pendente",
+      "legenda": "Vai viajar de avião com crianças? Na descida: peito, mamadeira ou chupeta para o bebê; beber água, engolir e bocejar para os maiores; e fique acordado. Gripe forte ou otite? Fale com o otorrino antes.\n\nComente OUVIDO para tirar dúvidas.\n\nFonte: AAO-HNS — Ears and Altitude; American Academy of Pediatrics.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #ferias #viagemcomcriancas",
+      "status": "rascunho",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2026-12-17"
     },
     {
-      "id": "m09-clinica",
-      "tipo": "feed",
+      "id": "t-r04-aviao-com-criancas",
+      "tipo": "story",
       "imagens": [
-        "M09-Clinica.jpg"
+        "T-R04-Aviao-com-criancas.jpg"
       ],
-      "legenda": "Clínica Otorrinolaringológica Santa Catharina: cuidado especializado em ouvido, nariz e garganta, perto de você.\n\nAtendemos crianças e adultos de Porto Seguro, Arraial d'Ajuda, Trancoso, Santa Cruz Cabrália, Eunápolis e de todo o extremo sul da Bahia.\n\n📍 Av. Raimundo Costa Sampaio, 92 (antiga Rua do Cais), Centro — em frente à fila de entrada de carros da balsa.\n\nComente AGENDA ou agende em dramichelethemis.com.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #clinicaotorrino #eunapolis #santacruzcabralia #teixeiradefreitas",
-      "status": "pendente",
+      "legenda": "",
+      "status": "rascunho",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2026-12-17"
     },
     {
-      "id": "m10-ouvir-respirar",
+      "id": "n02-aviao",
       "tipo": "feed",
       "imagens": [
-        "M10-Ouvir-respirar.jpg"
+        "N02-Aviao.jpg"
       ],
-      "legenda": "Ouvir, respirar e falar bem fazem diferença em todas as fases da vida — do primeiro choro do bebê à rotina do adulto.\n\nAqui você vai encontrar informação de qualidade sobre ouvido, nariz e garganta, sempre baseada nas sociedades médicas, com atenção especial à otorrino pediátrica e à cirurgia.\n\nAtendimento para Porto Seguro, Arraial d'Ajuda, Trancoso, Santa Cruz Cabrália, Eunápolis e todo o extremo sul da Bahia.\n\nTem alguma dúvida? Comente AGENDA que enviamos o link de agendamento no direct.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #otorrinopediatrico #eunapolis #trancoso #arraialdajuda",
-      "status": "pendente",
+      "legenda": "Vai viajar de avião nas férias? ✈️ A mudança de pressão na descida é a principal causa de dor de ouvido no voo.\n\n→ Bebês: ofereça peito, mamadeira ou chupeta na decolagem e, principalmente, na descida\n→ Crianças maiores e adultos: engolir, bocejar e beber água ajudam a equilibrar a pressão\n→ Fique acordado durante a descida\n→ Gripe forte, otite ou cirurgia recente no ouvido? Converse com o otorrino antes de voar\n\nSalve para a viagem! Comente OUVIDO para tirar dúvidas.\n\nFonte: AAO-HNS — Ears and Altitude (barotrauma); American Academy of Pediatrics — HealthyChildren.org.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #ferias #viagemcomcriancas #ouvido #barotrauma",
+      "status": "rascunho",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "t-n02-aviao",
+      "tipo": "story",
+      "imagens": [
+        "T-N02-Aviao.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-18"
     },
     {
       "id": "m11-formacao",
@@ -160,67 +366,372 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2026-12-21"
     },
     {
-      "id": "r01-boca-aberta",
+      "id": "t-m11-formacao",
+      "tipo": "story",
+      "imagens": [
+        "T-M11-Formacao.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "s06-bateria",
+      "tipo": "story",
+      "imagens": [
+        "S06-Bateria.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-22"
+    },
+    {
+      "id": "n03-voz-nas-festas",
+      "tipo": "feed",
+      "imagens": [
+        "N03-Voz-nas-festas.jpg"
+      ],
+      "legenda": "Confraternizações, música alta, conversa animada… e no dia seguinte a voz some? 🎶\n\n• Beba água ao longo do dia\n• Não dispute com a música alta: aproxime-se em vez de gritar\n• Álcool e cigarro ressecam e irritam as pregas vocais\n• Rouquidão por mais de 4 semanas merece avaliação com o otorrino\n\nComente VOZ com a sua dúvida.\n\nFonte: AAO-HNS — Clinical Practice Guideline: Hoarseness (Dysphonia) (2018); ABORL-CCF.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #voz #rouquidao #saudevocal #canto",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-23"
+    },
+    {
+      "id": "t-n03-voz-nas-festas",
+      "tipo": "story",
+      "imagens": [
+        "T-N03-Voz-nas-festas.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-23"
+    },
+    {
+      "id": "r05-feliz-natal",
       "tipo": "reel",
       "imagens": [
-        "R01-Boca-aberta.mp4"
+        "R05-Feliz-Natal.mp4"
       ],
-      "legenda": "Seu filho dorme de boca aberta? 😴\n\nFique atento se ele ronca 3 ou mais noites por semana, faz pausas ou engasga dormindo, respira pela boca, tem sono agitado ou acorda cansado. Pode ser sinal de amígdalas e adenoide aumentadas — quem avalia é o otorrinolaringologista.\n\nComente SONO e enviamos o link de agendamento no direct.\n\nFonte: American Academy of Pediatrics (2012); ABORL-CCF.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #respiracaobucal #roncoinfantil #maternidade #otorrinopediatrico",
+      "legenda": "Feliz Natal! 🎄 Que a sua família tenha muitos motivos para ouvir, respirar e sorrir junta.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #feliznatal",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-24"
+    },
+    {
+      "id": "t-r05-feliz-natal",
+      "tipo": "story",
+      "imagens": [
+        "T-R05-Feliz-Natal.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-24"
+    },
+    {
+      "id": "n04-feliz-natal",
+      "tipo": "feed",
+      "imagens": [
+        "N04-Feliz-Natal.jpg"
+      ],
+      "legenda": "Feliz Natal! 🎄\n\nQue a sua família tenha muitos motivos para ouvir, respirar e sorrir junta.\n\nCom carinho, Dra. Michele Themis e equipe da Clínica Otorrinolaringológica Santa Catharina.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #feliznatal #natal2026",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-25"
+    },
+    {
+      "id": "t-n04-feliz-natal",
+      "tipo": "story",
+      "imagens": [
+        "T-N04-Feliz-Natal.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-25"
+    },
+    {
+      "id": "n05-som-alto",
+      "tipo": "feed",
+      "imagens": [
+        "N05-Som-alto.jpg"
+      ],
+      "legenda": "Fone o dia todo, festa com caixa de som potente… até quando o ouvido aguenta? 🎧\n\n• Fones: volume baixo — se quem está ao lado escuta, está alto demais\n• Faça pausas e limite o tempo de exposição\n• Em festas e shows, fique longe das caixas de som\n• Zumbido ou ouvido abafado depois do barulho é sinal de alerta\n\nA perda auditiva por ruído é permanente, mas pode ser prevenida. Comente OUVIDO para tirar dúvidas.\n\nFonte: Organização Mundial da Saúde — iniciativa Make Listening Safe.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #saudeauditiva #fonedeouvido #zumbido",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-28"
+    },
+    {
+      "id": "t-n05-som-alto",
+      "tipo": "story",
+      "imagens": [
+        "T-N05-Som-alto.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-28"
+    },
+    {
+      "id": "s07-abafador",
+      "tipo": "story",
+      "imagens": [
+        "S07-Abafador.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-29"
+    },
+    {
+      "id": "n06-fogos",
+      "tipo": "feed",
+      "imagens": [
+        "N06-Fogos.jpg"
+      ],
+      "legenda": "Réveillon em Porto Seguro é sinônimo de queima de fogos — e o ouvido merece cuidado. 🎆\n\n• Assista de longe: o estouro perto do ouvido pode causar lesão\n• Bebês e crianças: use protetor auricular do tipo abafador\n• Perda de audição súbita, zumbido ou ouvido abafado que não passa: procure atendimento com urgência\n\nCompartilhe com quem vai passar a virada com crianças. Comente OUVIDO para tirar dúvidas.\n\nFonte: OMS — Make Listening Safe; AAO-HNS — Clinical Practice Guideline: Sudden Hearing Loss (2019).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #reveillon #reveillonportoseguro #fogos #saudeauditiva",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-30"
+    },
+    {
+      "id": "t-n06-fogos",
+      "tipo": "story",
+      "imagens": [
+        "T-N06-Fogos.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-30"
+    },
+    {
+      "id": "r06-fogos",
+      "tipo": "reel",
+      "imagens": [
+        "R06-Fogos.mp4"
+      ],
+      "legenda": "Fogos hoje à noite? Assista de longe, use abafador nos ouvidos de bebês e crianças, e procure atendimento se ficar com zumbido ou ouvido abafado que não passa. Feliz 2027, com saúde!\n\nComente OUVIDO para tirar dúvidas.\n\nFonte: OMS — Make Listening Safe; AAO-HNS — Perda Auditiva Súbita (2019).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #reveillon #reveillonportoseguro",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "t-r06-fogos",
+      "tipo": "story",
+      "imagens": [
+        "T-R06-Fogos.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "n07-feliz-2027",
+      "tipo": "feed",
+      "imagens": [
+        "N07-Feliz-2027.jpg"
+      ],
+      "legenda": "Feliz 2027! ✨\n\nQue o novo ano traga saúde, boas notícias e muitas risadas para ouvir.\n\nObrigada pela confiança em 2026. Dra. Michele Themis e equipe.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #anonovo #feliz2027",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-01"
+    },
+    {
+      "id": "t-n07-feliz-2027",
+      "tipo": "story",
+      "imagens": [
+        "T-N07-Feliz-2027.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-01"
+    },
+    {
+      "id": "n08-janeiro-branco",
+      "tipo": "feed",
+      "imagens": [
+        "N08-Janeiro-Branco.jpg"
+      ],
+      "legenda": "Janeiro Branco: mês de cuidar da saúde mental. 🤍\n\nO zumbido pode atrapalhar o sono e a concentração e vir acompanhado de ansiedade. A boa notícia: zumbido tem tratamento — e cuidar das emoções faz parte dele.\n\nProcure avaliação logo se o zumbido for em um ouvido só, pulsátil ou vier com perda de audição. Barulho, estresse e noites mal dormidas podem piorar o sintoma.\n\nComente ZUMBIDO para tirar dúvidas.\n\nFonte: AAO-HNS — Clinical Practice Guideline: Tinnitus (2014); campanha Janeiro Branco.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #janeirobranco #zumbido #saudemental",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-04"
+    },
+    {
+      "id": "t-n08-janeiro-branco",
+      "tipo": "story",
+      "imagens": [
+        "T-N08-Janeiro-Branco.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-04"
+    },
+    {
+      "id": "s08-janeiro-branco",
+      "tipo": "story",
+      "imagens": [
+        "S08-Janeiro-Branco.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-05"
+    },
+    {
+      "id": "m07-rinite",
+      "tipo": "feed",
+      "imagens": [
+        "M07-Rinite.jpg"
+      ],
+      "legenda": "Nariz entupido o ano todo? Pode ser rinite alérgica.\n\nCuidados que ajudam:\n→ Lavagem nasal com soro fisiológico\n→ Menos ácaros: capas no colchão, roupa de cama lavada com frequência, menos tapetes e pelúcias no quarto\n→ Atenção ao descongestionante nasal de farmácia: o uso prolongado pode piorar a obstrução (efeito rebote)\n→ Sintomas persistentes merecem avaliação — o tratamento é individual\n\nComente NARIZ e enviamos o link de agendamento.\n\nFonte: IV Consenso Brasileiro sobre Rinites — ASBAI, ABORL-CCF e SBP (2017).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #rinite #rinitealergica #narizentupido #lavagemnasal",
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2027-01-06"
     },
     {
-      "id": "s04-prazer",
+      "id": "t-m07-rinite",
       "tipo": "story",
       "imagens": [
-        "S04-Prazer.jpg"
+        "T-M07-Rinite.jpg"
       ],
       "legenda": "",
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2027-01-06"
     },
     {
-      "id": "s05-onde-estamos",
+      "id": "r07-sangramento-nasal",
+      "tipo": "reel",
+      "imagens": [
+        "R07-Sangramento-nasal.mp4"
+      ],
+      "legenda": "Sangrou o nariz? Sente, incline a cabeça para a frente e aperte a parte mole do nariz por 10 a 15 minutos. Nunca incline para trás. Não parou em 20 minutos? Procure atendimento.\n\nComente NARIZ para agendar.\n\nFonte: AAO-HNS — Diretriz de Epistaxe (2020).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #primeirossocorros #epistaxe",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-07"
+    },
+    {
+      "id": "t-r07-sangramento-nasal",
       "tipo": "story",
       "imagens": [
-        "S05-Onde-estamos.jpg"
+        "T-R07-Sangramento-nasal.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-07"
+    },
+    {
+      "id": "n09-mergulho",
+      "tipo": "feed",
+      "imagens": [
+        "N09-Mergulho.jpg"
+      ],
+      "legenda": "Recifes, piscinas naturais, mergulho… o verão no extremo sul da Bahia é um convite. 🐠 Mas o ouvido sente a pressão da água.\n\n→ Equalize cedo e com suavidade, antes de sentir dor\n→ Doeu? Pare, suba um pouco e tente de novo. Nunca force\n→ Gripado ou com o nariz entupido? Não mergulhe\n→ Dor forte, tontura ou sangramento depois do mergulho: procure atendimento\n\nSalve para o próximo passeio! Comente OUVIDO para tirar dúvidas.\n\nFonte: Divers Alert Network (DAN); AAO-HNS — Ears and Altitude (barotrauma).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #mergulho #recifedefora #veraobahia #barotrauma",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-08"
+    },
+    {
+      "id": "t-n09-mergulho",
+      "tipo": "story",
+      "imagens": [
+        "T-N09-Mergulho.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-08"
+    },
+    {
+      "id": "m08-dor-de-ouvido",
+      "tipo": "feed",
+      "imagens": [
+        "M08-Dor-de-ouvido.jpg"
+      ],
+      "legenda": "Dor de ouvido na criança: quando procurar o otorrino?\n\n• Febre alta ou dor intensa\n• Secreção saindo do ouvido\n• Dor que não melhora em 48 horas\n• Vermelhidão ou inchaço atrás da orelha\n• Bebês com menos de 6 meses\n\nE um cuidado importante: não pingue nada no ouvido sem orientação médica.\n\nSalve este post. Comente OUVIDO para agendar.\n\nFonte: American Academy of Pediatrics — The Diagnosis and Management of Acute Otitis Media (2013); Sociedade Brasileira de Pediatria.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #otite #doordeouvido #otitemedia #pediatria #otorrinopediatrico",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-11"
+    },
+    {
+      "id": "t-m08-dor-de-ouvido",
+      "tipo": "story",
+      "imagens": [
+        "T-M08-Dor-de-ouvido.jpg"
       ],
       "legenda": "",
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
-    },
-    {
-      "id": "s02-agende",
-      "tipo": "story",
-      "imagens": [
-        "S02-Agende.jpg"
-      ],
-      "legenda": "",
-      "status": "pendente",
-      "publicado_em": null,
-      "permalink": null,
-      "erro": null
-    },
-    {
-      "id": "s01-ronco",
-      "tipo": "story",
-      "imagens": [
-        "S01-Ronco.jpg"
-      ],
-      "legenda": "",
-      "status": "pendente",
-      "publicado_em": null,
-      "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2027-01-11"
     },
     {
       "id": "s03-orelhinha",
@@ -232,7 +743,320 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "data": "2027-01-12"
+    },
+    {
+      "id": "n10-sinusite",
+      "tipo": "feed",
+      "imagens": [
+        "N10-Sinusite.jpg"
+      ],
+      "legenda": "Resfriado ou sinusite? 🤧\n\n• O resfriado costuma melhorar em até 10 dias\n• Suspeite de sinusite bacteriana se os sintomas passam de 10 dias ou pioram depois de terem melhorado\n• Antibiótico só com indicação médica: a maioria dos casos é viral\n\nComente NARIZ com a sua dúvida.\n\nFonte: EPOS 2020 — European Position Paper on Rhinosinusitis; AAO-HNS — Clinical Practice Guideline: Adult Sinusitis (2015).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #sinusite #resfriado #nariz",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-13"
+    },
+    {
+      "id": "t-n10-sinusite",
+      "tipo": "story",
+      "imagens": [
+        "T-N10-Sinusite.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-13"
+    },
+    {
+      "id": "r08-zumbido",
+      "tipo": "reel",
+      "imagens": [
+        "R08-Zumbido.mp4"
+      ],
+      "legenda": "Ouve um chiado que ninguém mais ouve? Procure avaliação se o zumbido for em um ouvido só, pulsar com o coração, vier com perda de audição ou tontura, ou atrapalhar o sono e o humor. Zumbido tem tratamento.\n\nComente ZUMBIDO para tirar dúvidas.\n\nFonte: AAO-HNS — Diretriz de Zumbido (2014).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #zumbido #janeirobranco",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-14"
+    },
+    {
+      "id": "t-r08-zumbido",
+      "tipo": "story",
+      "imagens": [
+        "T-R08-Zumbido.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-14"
+    },
+    {
+      "id": "m09-clinica",
+      "tipo": "feed",
+      "imagens": [
+        "M09-Clinica.jpg"
+      ],
+      "legenda": "Clínica Otorrinolaringológica Santa Catharina: cuidado especializado em ouvido, nariz e garganta, perto de você.\n\nAtendemos crianças e adultos de Porto Seguro, Arraial d'Ajuda, Trancoso, Santa Cruz Cabrália, Eunápolis e de todo o extremo sul da Bahia.\n\n📍 Av. Raimundo Costa Sampaio, 92 (antiga Rua do Cais), Centro — em frente à fila de entrada de carros da balsa.\n\nComente AGENDA ou agende em dramichelethemis.com.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #clinicaotorrino #eunapolis #santacruzcabralia #teixeiradefreitas",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-15"
+    },
+    {
+      "id": "t-m09-clinica",
+      "tipo": "story",
+      "imagens": [
+        "T-M09-Clinica.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-15"
+    },
+    {
+      "id": "n11-sangramento-nasal",
+      "tipo": "feed",
+      "imagens": [
+        "N11-Sangramento-nasal.jpg"
+      ],
+      "legenda": "Sangramento no nariz: o que fazer? 🩸\n\n1. Sente e incline a cabeça para a FRENTE (nunca para trás)\n2. Aperte a parte mole do nariz por 10 a 15 minutos, sem soltar para olhar\n3. Não parou em 20 minutos, é muito intenso ou aconteceu depois de uma pancada? Procure atendimento\n\nSangramentos frequentes merecem avaliação com o otorrino. Salve este post! Comente NARIZ para agendar.\n\nFonte: AAO-HNS — Clinical Practice Guideline: Nosebleed (Epistaxis) (2020).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #sangramentonasal #epistaxe #primeirossocorros",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-18"
+    },
+    {
+      "id": "t-n11-sangramento-nasal",
+      "tipo": "story",
+      "imagens": [
+        "T-N11-Sangramento-nasal.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-18"
+    },
+    {
+      "id": "s09-repetir",
+      "tipo": "story",
+      "imagens": [
+        "S09-Repetir.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-19"
+    },
+    {
+      "id": "n12-teste-da-linguinha",
+      "tipo": "feed",
+      "imagens": [
+        "N12-Teste-da-linguinha.jpg"
+      ],
+      "legenda": "Teste da linguinha 👶\n\nA avaliação do frênulo da língua é obrigatória nas maternidades do Brasil (Lei 13.002/2014).\n\n• Dificuldade para mamar, estalos durante a mamada ou dor no peito da mãe podem ser sinais\n• Nem todo frênulo curto precisa de cirurgia: a decisão é individual\n\nComente LINGUINHA para tirar dúvidas.\n\nFonte: Lei Federal 13.002/2014; Ministério da Saúde — nota técnica sobre avaliação do frênulo lingual em recém-nascidos (2018).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #testedalinguinha #amamentacao #recemnascido #maternidade",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-20"
+    },
+    {
+      "id": "t-n12-teste-da-linguinha",
+      "tipo": "story",
+      "imagens": [
+        "T-N12-Teste-da-linguinha.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-20"
+    },
+    {
+      "id": "r09-mergulho",
+      "tipo": "reel",
+      "imagens": [
+        "R09-Mergulho.mp4"
+      ],
+      "legenda": "Mergulho nos recifes de Porto Seguro? Equalize cedo e com suavidade; doeu, pare e suba um pouco; gripado, não mergulhe. Dor forte ou tontura depois: procure atendimento.\n\nComente OUVIDO para tirar dúvidas.\n\nFonte: Divers Alert Network (DAN); AAO-HNS — Ears and Altitude.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #mergulho #veraobahia",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-21"
+    },
+    {
+      "id": "t-r09-mergulho",
+      "tipo": "story",
+      "imagens": [
+        "T-R09-Mergulho.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-21"
+    },
+    {
+      "id": "m10-ouvir-respirar",
+      "tipo": "feed",
+      "imagens": [
+        "M10-Ouvir-respirar.jpg"
+      ],
+      "legenda": "Ouvir, respirar e falar bem fazem diferença em todas as fases da vida — do primeiro choro do bebê à rotina do adulto.\n\nAqui você vai encontrar informação de qualidade sobre ouvido, nariz e garganta, sempre baseada nas sociedades médicas, com atenção especial à otorrino pediátrica e à cirurgia.\n\nAtendimento para Porto Seguro, Arraial d'Ajuda, Trancoso, Santa Cruz Cabrália, Eunápolis e todo o extremo sul da Bahia.\n\nTem alguma dúvida? Comente AGENDA que enviamos o link de agendamento no direct.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #otorrinopediatrico #eunapolis #trancoso #arraialdajuda",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-22"
+    },
+    {
+      "id": "t-m10-ouvir-respirar",
+      "tipo": "story",
+      "imagens": [
+        "T-M10-Ouvir-respirar.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-22"
+    },
+    {
+      "id": "n13-audicao-no-idoso",
+      "tipo": "feed",
+      "imagens": [
+        "N13-Audicao-no-idoso.jpg"
+      ],
+      "legenda": "Perda auditiva no idoso não é “coisa da idade”. 👂\n\n• Pedir para repetir, aumentar a TV e evitar conversas em grupo são sinais comuns\n• Tratar a perda auditiva melhora a comunicação e a qualidade de vida\n• Perda auditiva sem tratamento está entre os fatores de risco modificáveis para demência\n\nMarque alguém que precisa ver isso. Comente OUVIDO para agendar.\n\nFonte: OMS — World Report on Hearing (2021); Comissão Lancet sobre prevenção da demência (2020).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #saudeauditiva #terceiraidade #audicao",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-25"
+    },
+    {
+      "id": "t-n13-audicao-no-idoso",
+      "tipo": "story",
+      "imagens": [
+        "T-N13-Audicao-no-idoso.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-25"
+    },
+    {
+      "id": "s01-ronco",
+      "tipo": "story",
+      "imagens": [
+        "S01-Ronco.jpg"
+      ],
+      "legenda": "",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-26"
+    },
+    {
+      "id": "n14-tontura",
+      "tipo": "feed",
+      "imagens": [
+        "N14-Tontura.jpg"
+      ],
+      "legenda": "Nem toda tontura é labirintite. 🌀\n\nA causa mais comum de vertigem é a VPPB (vertigem posicional paroxística benigna): crises curtas ao deitar, levantar ou virar na cama. Ela tem tratamento com manobras feitas no consultório.\n\n⚠️ Tontura com fala enrolada, fraqueza, visão dupla ou dor de cabeça forte: vá ao pronto-socorro.\n\nComente TONTURA para tirar dúvidas.\n\nFonte: AAO-HNS — Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (2017).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #tontura #labirintite #vertigem #vppb",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-27"
+    },
+    {
+      "id": "t-n14-tontura",
+      "tipo": "story",
+      "imagens": [
+        "T-N14-Tontura.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-27"
+    },
+    {
+      "id": "r03-mitos-do-ouvido",
+      "tipo": "reel",
+      "imagens": [
+        "R03-Mitos-do-ouvido.mp4"
+      ],
+      "legenda": "3 mitos sobre o ouvido: cotonete limpa, vela de ouvido remove a cera, pingar remédio por conta própria resolve a dor. A cera protege — dor ou ouvido tampado? Procure o otorrino.\n\nComente OUVIDO para tirar dúvidas.\n\nFonte: AAO-HNS — Diretriz de Cerúmen (2017).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #cotonete #ceradeouvido #mitoouverdade",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-28"
+    },
+    {
+      "id": "t-r03-mitos-do-ouvido",
+      "tipo": "story",
+      "imagens": [
+        "T-R03-Mitos-do-ouvido.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-28"
+    },
+    {
+      "id": "n15-volta-as-aulas",
+      "tipo": "feed",
+      "imagens": [
+        "N15-Volta-as-aulas.jpg"
+      ],
+      "legenda": "Volta às aulas: desatenção na escola? Olhe também a audição. 🎒\n\n• Pedir para repetir, falar alto ou se distrair com facilidade podem ser sinais de perda auditiva — às vezes por otite com secreção, sem dor\n• Ronco e respiração pela boca atrapalham o sono e o aprendizado\n• Uma avaliação com o otorrino ajuda a esclarecer\n\nComente AGENDA para receber o link de agendamento.\n\nFonte: Sociedade Brasileira de Pediatria; AAO-HNS — Clinical Practice Guideline: Otitis Media with Effusion (2016).\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #voltaasaulas #otorrinopediatrico #audicaoinfantil",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-29"
+    },
+    {
+      "id": "t-n15-volta-as-aulas",
+      "tipo": "story",
+      "imagens": [
+        "T-N15-Volta-as-aulas.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-29"
     }
   ]
 }

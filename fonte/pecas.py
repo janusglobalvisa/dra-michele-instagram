@@ -67,6 +67,7 @@ footer .crm{color:var(--ameixa)} .escuro footer .crm{color:var(--rose2)}
 .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(44,15,36,.92) 0%,rgba(44,15,36,.55) 16%,rgba(44,15,36,0) 32%,rgba(44,15,36,0) 62%,#2C0F24 100%)}
 .comfoto{background:#2C0F24}.comfoto main{justify-content:flex-end;padding-bottom:30px}.comfoto .montanha{display:none}
 .comfoto h1{font-size:92px}.comfoto .lead{margin-top:30px}
+.previa{display:block;width:780px;margin:0 auto;border-radius:28px;box-shadow:0 30px 80px rgba(59,21,48,.35)}
 .logo-grande{width:560px;margin:0 auto 70px}
 """
 
@@ -225,7 +226,7 @@ PECAS = {
  'S04-Prazer': dict(story=True, tema='escuro', eyebrow='Prazer!', foto=('dra-michele-consultorio.jpg', 1560, '45% 60%', 'auto 190%'), corpo="""
    <h1>Dra. Michele <em>Themis</em></h1>
    <p class="lead">Otorrinolaringologista em Porto Seguro · crianças e adultos.</p>"""),
- 'S01-Ronco': dict(story=True, tema='claro', eyebrow='Novo no feed', corpo="""
+ 'S01-Ronco': dict(story=True, tema='claro', eyebrow='Sono infantil', corpo="""
    <span class="selo">Sono infantil</span>
    <h1>Seu filho <em>ronca</em>?</h1>
    <p class="lead">Veja os 6 sinais de que o sono dele merece uma avaliação com o otorrino.</p>
@@ -247,8 +248,33 @@ PECAS = {
    <p class="lead">O ideal é fazer até o 1º mês de vida. Seu bebê já fez?</p>"""),
 }
 
+from leva2 import LEVA2  # noqa: E402
+PECAS.update(LEVA2)
+
+
+def teasers():
+    """Story automático de chamada para cada post de feed (1ª imagem) e cada Reel (capa)."""
+    import glob, re
+    raiz = os.path.dirname(AQUI)
+    out = {}
+    for i, f in enumerate(sorted(glob.glob(os.path.join(raiz, 'posts', '*.jpg')))):
+        base = os.path.basename(f)[:-4]
+        if re.search(r'-[2-9]$', base):
+            continue
+        out['T-' + base] = dict(story=True, tema='escuro' if i % 2 else 'claro', eyebrow='Novo no feed',
+                                corpo=f'<img class="previa" src="../../posts/{base}.jpg">'
+                                      '<div class="cta" style="justify-content:center"><span class="k">NOVO POST</span> veja no perfil</div>')
+    for f in sorted(glob.glob(os.path.join(raiz, 'reels', 'capas', '*.jpg'))):
+        base = os.path.basename(f)[:-4]
+        out['T-' + base] = dict(story=True, tema='claro', eyebrow='Novo reel',
+                                corpo=f'<img class="previa" src="../../reels/capas/{base}.jpg" style="width:600px">'
+                                      '<div class="cta" style="justify-content:center"><span class="k">NOVO REEL</span> assista no perfil</div>')
+    return out
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
+    PECAS.update(teasers())
     lista = []
     for nome, p in PECAS.items():
         p = dict(p)
