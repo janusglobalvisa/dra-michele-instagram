@@ -146,6 +146,24 @@
       "data": "2026-12-07"
     },
     {
+      "id": "m13-corpos-estranhos",
+      "tipo": "carrossel",
+      "imagens": [
+        "M13-CE-capa.jpg",
+        "M13-CE-2.jpg",
+        "M13-CE-3.jpg",
+        "M13-CE-4.jpg",
+        "M13-CE-5.jpg",
+        "M13-CE-6.jpg"
+      ],
+      "legenda": "O que já retiramos do nariz e do ouvido de crianças aqui no consultório. 👀\n\nGrãos de feijão e sementes, miçangas, pérolas de bijuteria, um dadinho, peças de brinquedo e até insetos. São objetos reais, fotografados ao lado da caneta para você ter noção do tamanho.\n\nSe suspeitar de que a criança colocou algo no nariz ou no ouvido:\n→ Não tente retirar com pinça ou cotonete: o objeto pode ir mais para dentro e machucar\n→ Secreção com mau cheiro saindo de uma narina só pode ser sinal de objeto esquecido\n→ Bateria de botão no nariz ou no ouvido é EMERGÊNCIA: pronto-socorro imediatamente\n→ Falta de ar ou engasgo: emergência\n→ Nos demais casos, procure o otorrinolaringologista para a retirada segura\n\nCompartilhe com quem tem crianças pequenas em casa. Comente AGENDA para receber o link de agendamento.\n\nFonte: Sociedade Brasileira de Pediatria; ABORL-CCF; AAO-HNS.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #corpoestranho #segurancainfantil #otorrinopediatrico #maternidade",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-08"
+    },
+    {
       "id": "s05-onde-estamos",
       "tipo": "story",
       "imagens": [
@@ -153,6 +171,19 @@
       ],
       "legenda": "",
       "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2026-12-08"
+    },
+    {
+      "id": "t-m13-ce-capa",
+      "tipo": "story",
+      "imagens": [
+        "T-M13-CE-capa.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
       "publicado_em": null,
       "permalink": null,
       "erro": null,

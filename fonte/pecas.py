@@ -249,7 +249,9 @@ PECAS = {
 }
 
 from leva2 import LEVA2  # noqa: E402
+from leva3 import LEVA3  # noqa: E402
 PECAS.update(LEVA2)
+PECAS.update(LEVA3)
 
 
 def teasers():

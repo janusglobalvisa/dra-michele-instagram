@@ -122,7 +122,7 @@ Em todo dia de post de feed ou Reel sai também um Story automático de chamada 
 | 03/12 qui | | Boca aberta | |
 | 04/12 sex | Ronco infantil | | |
 | 07/12 seg | Ouvido de nadador | | |
-| 08/12 ter | | | Onde estamos |
+| 08/12 ter | Corpos estranhos retirados (carrossel, fotos reais) — RASCUNHO | | Onde estamos |
 | 09/12 qua | Mito do cotonete | | |
 | 10/12 qui | | Sinais de perda auditiva (Dia da Pessoa com Deficiência, 3/12) | |
 | 11/12 sex | Natal seguro: brinquedos e baterias | | |
@@ -175,3 +175,10 @@ Sempre confirmar a data exata do ano antes de usar. Nunca inventar "dia do otorr
 - Dia das Crianças (12/10) e Dia do Médico (18/10).
 - Dia Nacional de Prevenção e Combate à Surdez (10/11).
 - Sazonais da região: alta temporada e mergulho (dez–fev), inverno/rinite e gripes (mai–ago), Réveillon.
+
+## 10. Fotos clínicas
+- Só o objeto/peça (corpo estranho) ou imagem endoscópica sem identificação. Nunca rosto, corpo, nome,
+  prontuário, agenda, telas ou papéis com dados (foto descartada em 01/12 por mostrar agenda com telefones e valores).
+- Autorização escrita dos responsáveis fica no prontuário da clínica — nunca no repositório.
+- Recortar e remover EXIF antes de salvar em `fotos/` (repositório público). Originais nunca entram aqui.
+- Sem sangue/campo cirúrgico, sem antes/depois (CFM 2.336/2023).
