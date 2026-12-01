@@ -13,6 +13,8 @@ Dra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209 (UF
   Contatos já preenchidos nas legendas (`config.contato_agendamento`). Currículo na seção 7 do `GUIA.md`.
 - `marca/` — logo em vetor (ameixa e branco) e a montanha do logo.
 - `fonte/pecas.py` (textos e layout) → `node fonte/render.js` gera `posts/` (1080×1350) e `stories/` (1080×1920).
+- `publicar.py` — publica o próximo pendente: `python3 publicar.py --tipo feed|reel|story` ou `--checar`.
+  Token injetado pelo proxy (ambiente "COSC Dra Michele Themis", host graph.facebook.com). IG id 17841460703217260.
 - Reels: HTML com `render(t)` em `fonte/html/`, gravado com `fonte/motor/rec.js` e montado com `fonte/motor/encode.sh` → `reels/`.
 
 ## Regras essenciais
@@ -20,5 +22,5 @@ Dra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209 (UF
 - Nada de "a melhor", promessa de resultado, preço, sorteio, antes/depois ou depoimento de paciente.
 - Legenda termina com "Conteúdo informativo; não substitui a consulta médica." e uma palavra-chave para comentar.
 - Nunca gravar dados de pacientes ou leads neste repositório.
-- Este repositório é PRIVADO: a API do Instagram não consegue buscar imagens dele por URL.
-  Antes de automatizar a publicação, definir uma hospedagem pública para as mídias.
+- O repositório precisa ser PÚBLICO (o Instagram busca as mídias em raw.githubusercontent.com/…/main/).
+  Por isso: nada de dados de pacientes, leads, preços ou tokens aqui.

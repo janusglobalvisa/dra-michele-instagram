@@ -1,0 +1,131 @@
+"""Publica o próximo item pendente da fila no Instagram @clinicacoscportoseguro.
+
+  python3 publicar.py --checar          # só valida acesso e cota, não publica
+  python3 publicar.py --tipo feed       # próximo post de feed (imagem ou carrossel)
+  python3 publicar.py --tipo reel       # próximo Reel
+  python3 publicar.py --tipo story      # próximo Story
+
+O token NÃO fica neste repositório: o ambiente "COSC Dra Michele Themis" injeta a credencial
+nas chamadas para graph.facebook.com. Para rodar em outro lugar, defina IG_TOKEN.
+As mídias precisam estar num endereço público (repositório público no GitHub, branch main).
+"""
+import json, os, sys, time, urllib.parse, urllib.request, urllib.error
+from datetime import datetime, timezone
+
+FILA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fila.json')
+TOKEN = os.environ.get('IG_TOKEN', 'proxy-injected')
+
+
+def carregar():
+    with open(FILA, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def salvar(fila):
+    with open(FILA, 'w', encoding='utf-8') as f:
+        json.dump(fila, f, ensure_ascii=False, indent=2)
+        f.write('\n')
+
+
+def api(fila, metodo, caminho, params=None):
+    url = f"https://graph.facebook.com/{fila['config']['graph_version']}/{caminho}"
+    dados = urllib.parse.urlencode(params or {}).encode()
+    if metodo == 'GET' and params:
+        url, dados = url + '?' + dados.decode(), None
+    req = urllib.request.Request(url, data=dados if metodo == 'POST' else None, method=metodo,
+                                 headers={'Authorization': f'Bearer {TOKEN}'})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f'{metodo} {caminho} -> HTTP {e.code}: {e.read().decode()[:500]}')
+
+
+def esperar(fila, cid, tentativas=30):
+    for _ in range(tentativas):
+        st = api(fila, 'GET', cid, {'fields': 'status_code,status'})
+        if st.get('status_code') == 'FINISHED':
+            return
+        if st.get('status_code') in ('ERROR', 'EXPIRED'):
+            raise RuntimeError(f'Container {cid} falhou: {st}')
+        time.sleep(5)
+    raise RuntimeError(f'Container {cid} não ficou pronto a tempo')
+
+
+def url_publica(url):
+    """Recusa só quando o endereço comprovadamente não existe (ex.: repositório ainda privado)."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, method='HEAD'), timeout=30):
+            return
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            raise RuntimeError(f'Mídia não está pública (404): {url} — o repositório está público e no main?')
+    except Exception:
+        pass  # rede desta sessão pode não alcançar o host; o Instagram valida de novo
+
+
+def publicar(fila, post):
+    cfg, ig = fila['config'], fila['config']['ig_user_id']
+    tipo = post.get('tipo')
+    if tipo in ('feed', 'carrossel') and ('{CONTATO}' in post['legenda'] or 'Conteúdo informativo' not in post['legenda']):
+        raise RuntimeError('Legenda incompleta (contato ou aviso "Conteúdo informativo" ausente).')
+    if tipo == 'reel':
+        url = cfg['video_base_url'] + post['imagens'][0]
+        url_publica(url)
+        cid = api(fila, 'POST', f'{ig}/media', {'media_type': 'REELS', 'share_to_feed': 'true',
+                                                'video_url': url, 'caption': post['legenda']})['id']
+        esperar(fila, cid, tentativas=72)
+    elif tipo == 'story':
+        url = cfg['story_base_url'] + post['imagens'][0]
+        url_publica(url)
+        cid = api(fila, 'POST', f'{ig}/media', {'media_type': 'STORIES', 'image_url': url})['id']
+        esperar(fila, cid)
+    else:
+        urls = [cfg['image_base_url'] + i for i in post['imagens']]
+        for u in urls:
+            url_publica(u)
+        if len(urls) == 1:
+            cid = api(fila, 'POST', f'{ig}/media', {'image_url': urls[0], 'caption': post['legenda']})['id']
+        else:
+            filhos = []
+            for u in urls:
+                fid = api(fila, 'POST', f'{ig}/media', {'image_url': u, 'is_carousel_item': 'true'})['id']
+                esperar(fila, fid)
+                filhos.append(fid)
+            cid = api(fila, 'POST', f'{ig}/media', {'media_type': 'CAROUSEL', 'children': ','.join(filhos),
+                                                    'caption': post['legenda']})['id']
+        esperar(fila, cid)
+    mid = api(fila, 'POST', f'{ig}/media_publish', {'creation_id': cid})['id']
+    return api(fila, 'GET', mid, {'fields': 'permalink'}).get('permalink')
+
+
+def main():
+    fila = carregar()
+    ig = fila['config']['ig_user_id']
+    if '--checar' in sys.argv:
+        print(api(fila, 'GET', ig, {'fields': 'username,media_count,followers_count'}))
+        print(api(fila, 'GET', f'{ig}/content_publishing_limit', {'fields': 'quota_usage,config'}))
+        return
+    tipo = sys.argv[sys.argv.index('--tipo') + 1] if '--tipo' in sys.argv else 'feed'
+    grupos = {'feed': ('feed', 'carrossel'), 'reel': ('reel',), 'story': ('story',)}[tipo]
+    pendentes = [p for p in fila['posts'] if p['status'] == 'pendente' and p.get('tipo') in grupos]
+    if not pendentes:
+        print(f'FILA_VAZIA: nenhum item "{tipo}" pendente.')
+        return
+    post = pendentes[0]
+    try:
+        post['permalink'] = publicar(fila, post)
+        post['status'], post['erro'] = 'publicado', None
+        post['publicado_em'] = datetime.now(timezone.utc).isoformat(timespec='seconds')
+        print(f"PUBLICADO: {post['id']} -> {post['permalink']}")
+    except Exception as e:
+        post['status'], post['erro'] = 'erro', str(e)[:800]
+        print(f"ERRO: {post['id']}: {e}")
+        salvar(fila)
+        sys.exit(1)
+    salvar(fila)
+    print(f'Restam {len(pendentes) - 1} itens "{tipo}" pendentes.')
+
+
+if __name__ == '__main__':
+    main()
