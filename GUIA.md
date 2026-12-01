@@ -142,7 +142,7 @@ Em todo dia de post de feed ou Reel sai também um Story automático de chamada 
 | 31/12 qui | | Fogos: proteja os ouvidos | |
 | 01/01 sex | Feliz 2027 | | |
 | 04/01 seg | Janeiro Branco: zumbido e emoções | | |
-| 05/01 ter | | | Janeiro Branco |
+| 05/01 ter | Exame com câmera: como o otorrino encontra o objeto (carrossel) — RASCUNHO | | Janeiro Branco |
 | 06/01 qua | Rinite | | |
 | 07/01 qui | | Sangramento nasal | |
 | 08/01 sex | Mergulho nos recifes | | |

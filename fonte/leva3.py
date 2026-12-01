@@ -9,7 +9,7 @@ F_CE = 'Sociedade Brasileira de Pediatria; ABORL-CCF; AAO-HNS.'
 LEVA3 = {
  'M13-CE-capa': dict(tema='escuro', eyebrow='Otorrino pediátrica', contador='1 / 6', corpo="""
    <h1 style="font-size:84px">O que já retiramos do nariz e do ouvido de <em>crianças</em>.</h1>""" +
-   grade(['feijao', 'micanga-verde', 'dado', 'semente-vermelha', 'inseto-1', 'micanga-rosa'], cols=3, tam=250) +
+   grade(['feijao', 'micanga-verde', 'dado', 'semente-vermelha', 'inseto-3', 'micanga-rosa'], cols=3, tam=250) +
    """<p class="lead" style="margin-top:0">Objetos reais, retirados no consultório <b>→</b></p>"""),
  'M13-CE-2': dict(tema='claro', eyebrow='Otorrino pediátrica', contador='2 / 6', corpo="""
    <h2>Grãos e <em>sementes</em></h2>""" + grade(['feijao', 'semente-vermelha', 'grao-1', 'semente']) +
@@ -21,7 +21,7 @@ LEVA3 = {
    <h2>Peças de brinquedo e <em>bijuteria</em></h2>""" + grade(['dado', 'bijuteria', 'peca-preta', 'bolinha-laranja']) +
    """<p class="lead" style="margin-top:0;font-size:32px">Brinquedos com <b>peças pequenas</b> só com supervisão e na idade indicada.</p>"""),
  'M13-CE-5': dict(tema='escuro', eyebrow='Otorrino pediátrica', contador='5 / 6', fonte=F_CE, corpo="""
-   <h2>Insetos no <em>ouvido</em></h2>""" + grade(['inseto-1', 'inseto-2']) + """
+   <h2>Insetos no <em>ouvido</em></h2>""" + grade(['inseto-3', 'inseto-4']) + """
    <ul class="pontos"><li><b>Não coloque</b> cotonete, pinça ou outros objetos no ouvido.</li>
    <li><b>Procure o otorrino</b> para a retirada segura.</li></ul>"""),
  'M13-CE-6': dict(tema='escuro', eyebrow='Otorrino pediátrica', contador='6 / 6', fonte=F_CE, corpo="""
@@ -31,5 +31,23 @@ LEVA3 = {
     <li><b>Secreção com mau cheiro</b> saindo de uma narina só pode ser sinal de objeto esquecido.</li>
     <li><b>Bateria de botão</b> no nariz ou no ouvido é <b>emergência</b>: pronto-socorro imediatamente.</li>
     <li><b>Falta de ar ou engasgo</b>: emergência.</li></ul>
+   <div class="cta"><span class="k">AGENDA</span> comente para receber o link</div>"""),
+
+ 'M14-Camera-capa': dict(tema='escuro', eyebrow='Otorrino pediátrica', contador='1 / 4', corpo="""
+   <img src="../../fotos/ce/endo-3.jpg" style="width:520px;height:520px;object-fit:cover;border-radius:50%;margin:0 0 40px;box-shadow:0 0 0 10px rgba(231,184,207,.25)">
+   <h1 style="font-size:84px">Como o otorrino <em>encontra</em> o que ficou lá dentro?</h1>"""),
+ 'M14-Camera-2': dict(tema='claro', eyebrow='Exame com câmera', contador='2 / 4', corpo="""
+   <h2>Com uma câmera, o otorrino <em>enxerga</em> o objeto</h2>""" + grade(['endo-1', 'endo-2', 'endo-3'], cols=3, tam=290) +
+   """<p class="lead" style="margin-top:0;font-size:32px">Imagens reais de exames: um grão, uma conta azul e uma pérola, <b>escondidos entre as paredes</b> do nariz ou do ouvido.</p>"""),
+ 'M14-Camera-3': dict(tema='claro', eyebrow='Exame com câmera', contador='3 / 4', corpo="""
+   <h2>Depois, a retirada com <em>segurança</em></h2>""" + grade(['micanga-azul', 'larva-grao', 'algodao', 'inseto-5']) +
+   """<p class="lead" style="margin-top:0;font-size:32px">Com visão direta e instrumentos adequados — <b>sem empurrar o objeto</b> para dentro.</p>"""),
+ 'M14-Camera-4': dict(tema='escuro', eyebrow='Exame com câmera', contador='4 / 4', fonte=F_CE, corpo="""
+   <h2>Por que não tentar <em>em casa</em>?</h2>
+   <ul class="pontos">
+    <li>Sem enxergar, <b>pinça e cotonete</b> costumam empurrar o objeto mais para dentro.</li>
+    <li>A criança se mexe: <b>risco de machucar</b> o canal do ouvido, o tímpano ou o nariz.</li>
+    <li>Objetos podem estar <b>nos dois lados</b> ou ser mais de um.</li>
+    <li><b>Bateria de botão, falta de ar ou engasgo</b>: pronto-socorro imediatamente.</li></ul>
    <div class="cta"><span class="k">AGENDA</span> comente para receber o link</div>"""),
 }

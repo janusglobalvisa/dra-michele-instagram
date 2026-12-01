@@ -648,6 +648,22 @@
       "data": "2027-01-04"
     },
     {
+      "id": "m14-exame-camera",
+      "tipo": "carrossel",
+      "imagens": [
+        "M14-Camera-capa.jpg",
+        "M14-Camera-2.jpg",
+        "M14-Camera-3.jpg",
+        "M14-Camera-4.jpg"
+      ],
+      "legenda": "Como o otorrino encontra o que ficou lá dentro? 🔎\n\nCom uma câmera (endoscópio ou otoscópio), o otorrinolaringologista enxerga o nariz e o ouvido por dentro e localiza o objeto — mesmo quando ele está escondido entre as paredes do nariz ou perto do tímpano. Nas fotos, imagens reais de exames: um grão, uma conta azul e uma pérola.\n\nDepois, a retirada é feita com visão direta e instrumentos adequados, sem empurrar o objeto para dentro.\n\nPor que não tentar em casa?\n→ Sem enxergar, pinça e cotonete costumam empurrar o objeto mais para dentro\n→ A criança se mexe: risco de machucar o canal do ouvido, o tímpano ou o nariz\n→ Pode haver mais de um objeto, ou nos dois lados\n→ Bateria de botão, falta de ar ou engasgo: pronto-socorro imediatamente\n\nComente AGENDA para receber o link de agendamento.\n\nFonte: Sociedade Brasileira de Pediatria; ABORL-CCF; AAO-HNS.\nConteúdo informativo; não substitui a consulta médica.\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\nClínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA\n📅 Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia #corpoestranho #endoscopia #otorrinopediatrico #segurancainfantil",
+      "status": "rascunho",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-05"
+    },
+    {
       "id": "s08-janeiro-branco",
       "tipo": "story",
       "imagens": [
@@ -655,6 +671,19 @@
       ],
       "legenda": "",
       "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "data": "2027-01-05"
+    },
+    {
+      "id": "t-m14-camera-capa",
+      "tipo": "story",
+      "imagens": [
+        "T-M14-Camera-capa.jpg"
+      ],
+      "legenda": "",
+      "status": "rascunho",
       "publicado_em": null,
       "permalink": null,
       "erro": null,
