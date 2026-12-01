@@ -76,6 +76,9 @@ Só para comentários com palavra-chave. Nunca dar diagnóstico, nunca falar de 
 > ☎️ Telefone: (73) 98861-2201
 > Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado.
 
+**Perguntas sobre valor, convênio, plano, horário ou agendamento** (sem palavra-chave): resposta pública automática, só com o contato:
+> Olá! Para informações sobre valores, convênios e agendamento, fale com a nossa equipe pelo WhatsApp (73) 98874-0491 ou pelo telefone (73) 98861-2201. 💜
+
 **Perguntas clínicas no direct** (ex.: "meu filho está com dor de ouvido, o que dou?"): não são respondidas
 automaticamente; a rotina avisa a clínica com resumo e sugestão de resposta. Sinais de urgência (falta de
 ar, sangramento, febre alta em bebê) → orientar pronto-socorro.

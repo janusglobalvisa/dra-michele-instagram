@@ -3,7 +3,8 @@
   python3 responder.py --teste    # mostra o que faria, não envia nada
   python3 responder.py            # responde (comentário público + mensagem no direct)
 
-Regras (GUIA.md, seção 5): só comentários com palavra-chave, dos últimos 7 dias, ainda sem resposta da clínica.
+Regras (GUIA.md, seção 5): comentários com palavra-chave (público + direct) e perguntas sobre valor/convênio/
+horário (só resposta pública com WhatsApp e telefone, sem citar valores), dos últimos 7 dias, ainda sem resposta da clínica.
 Textos fixos, sem diagnóstico, preço, prazo ou convênio. Nada sobre os comentários é gravado no repositório.
 Comentários sem palavra-chave que pareçam perguntas são apenas listados (resumo) para a clínica responder.
 """
@@ -26,7 +27,13 @@ DIRECT = ('Olá! Obrigada pelo interesse. 💜\n\nPara agendar sua consulta com 
           'Clínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA.\n\n'
           'Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado. '
           'Em caso de urgência, procure o pronto-socorro.')
-PERGUNTA = re.compile(r'\?|\b(valor|pre[cç]o|quanto|atende|conv[eê]nio|plano|hor[aá]rio|consulta|como|onde)\b', re.I)
+PUBLICA_INFO = ('Olá! Para informações sobre valores, convênios e agendamento, fale com a nossa equipe '
+                'pelo WhatsApp (73) 98874-0491 ou pelo telefone (73) 98861-2201. 💜')
+# perguntas administrativas (valor, convênio, horário, agendamento): resposta automática só com o contato
+INFO = re.compile(r'\b(valor(es)?|pre[cç]os?|quanto (custa|[eé]|fica|sai)|custa|conv[eê]nios?|planos?( de sa[uú]de)?|'
+                  r'particular|unimed|hapvida|bradesco|sulam[eé]rica|cassi|aceita|atende[m]? (pelo|por|plano|conv)|'
+                  r'hor[aá]rios?|marcar|agendar|agendamento|telefone|whats(app)?|zap)\b', re.I)
+PERGUNTA = re.compile(r'\?|\b(como|onde|qual|quando|pode|posso|devo|normal)\b', re.I)
 
 
 def api(metodo, caminho, params=None, token=None):
@@ -67,6 +74,18 @@ def main():
     for m, c, ja in comentarios_recentes():
         texto = c.get('text', '')
         chave = next((k for k in CHAVES if re.search(rf'\b{k}\b', texto, re.I)), None)
+        if not chave and not ja and INFO.search(texto):
+            if teste:
+                print(f"[TESTE] responderia (INFO) em {m['permalink']}")
+            else:
+                try:
+                    api('POST', f"{c['id']}/replies", {'message': PUBLICA_INFO})
+                    print(f"RESPONDIDO (INFO, só contato): {m['permalink']}")
+                except Exception as e:
+                    erros.append(f'resposta pública falhou (INFO): {str(e)[:160]}')
+                    continue
+            respondidos += 1
+            continue
         if not chave:
             if not ja and PERGUNTA.search(texto):
                 perguntas.append(f"- {m['permalink']} : \"{texto[:140]}\"")
