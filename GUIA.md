@@ -177,4 +177,5 @@ Sempre confirmar a data exata do ano antes de usar. Nunca inventar "dia do otorr
 - Autorização escrita dos responsáveis fica no prontuário da clínica — nunca no repositório.
 - Recortar e remover EXIF antes de salvar em `fotos/` (repositório público). Originais nunca entram aqui.
 - Sem sangue/campo cirúrgico, sem antes/depois (CFM 2.336/2023).
-- Banco em `fotos/ce/` ainda não usado: feijao-2, conta-vermelha-2, milho, botao, espuma, semente-2, grao-2, bolinha-laranja (para Reel/posts futuros).
+- Descrições das fotos (local, idade aproximada) em `fotos/ce/descricoes.json` — usar na legenda, sem identificar o paciente.
+- Banco em `fotos/ce/` ainda não usado: brinco (ouvido direito, menina de 4 anos — USAR NA PRÓXIMA LEVA), feijao-2, conta-vermelha-2, milho, botao, espuma, semente-2, grao-2, bolinha-laranja (para Reel/posts futuros).
