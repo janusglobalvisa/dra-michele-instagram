@@ -17,17 +17,17 @@ PAGINA = '138046352925681'
 CONTA = 'clinicacoscportoseguro'
 CHAVES = ['AGENDA', 'AGENDE', 'SONO', 'OUVIDO', 'NARIZ', 'VOZ', 'ZUMBIDO', 'TONTURA', 'LINGUINHA',
           'ORELHINHA', 'CIRURGIA']
-CONTATO = 'dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201'
+CONTATO = 'ligação e WhatsApp (73) 98874-0491 · www.dramichelethemis.com'
 
 PUBLICA_DM = 'Olá! Enviamos as informações de agendamento no seu direct. 💜'
 PUBLICA_SEM_DM = f'Olá! Para agendar sua consulta: {CONTATO} 💜'
 DIRECT = ('Olá! Obrigada pelo interesse. 💜\n\nPara agendar sua consulta com a Dra. Michele Themis '
           '(Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209):\n'
-          '📅 Site: dramichelethemis.com\n💬 WhatsApp: (73) 98874-0491\n☎️ Telefone: (73) 98861-2201\n\n'
-          'Clínica Otorrinolaringológica Santa Catharina · Av. Raimundo Costa Sampaio, 92 – Centro, Porto Seguro/BA.\n\n'
+          '📲 Ligação e WhatsApp: (73) 98874-0491\n🔗 Agendamentos também pelo link: www.dramichelethemis.com\n'
+          '📍 Rua do Cais, 92 – em frente à fila de entrada de carros da balsa · Centro · Porto Seguro – Bahia.\n\n'
           'Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado.')
 PUBLICA_INFO = ('Olá! Para informações sobre valores, convênios e agendamento, fale com a nossa equipe '
-                'pelo WhatsApp (73) 98874-0491 ou pelo telefone (73) 98861-2201. 💜')
+                'por ligação ou WhatsApp: (73) 98874-0491. Agendamentos também pelo link www.dramichelethemis.com 💜')
 # perguntas administrativas (valor, convênio, horário, agendamento): resposta automática só com o contato
 INFO = re.compile(r'\b(valor(es)?|pre[cç]os?|quanto (custa|[eé]|fica|sai)|custa|conv[eê]nios?|planos?( de sa[uú]de)?|'
                   r'particular|unimed|hapvida|bradesco|sulam[eé]rica|cassi|aceita|atende[m]? (pelo|por|plano|conv)|'

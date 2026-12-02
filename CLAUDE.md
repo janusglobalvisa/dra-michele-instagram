@@ -3,8 +3,8 @@
 Responda sempre em português do Brasil, de forma didática: um passo de cada vez, com o caminho exato dos menus.
 
 Clínica Otorrinolaringológica Santa Catharina ("COSC") · Instagram @clinicacoscportoseguro
-Av. Raimundo Costa Sampaio, 92 (antiga Rua do Cais), Centro, Porto Seguro – BA.
-Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201.
+Rua do Cais, 92 (em frente à fila de entrada de carros da balsa), Centro, Porto Seguro – BA.
+Agendamento: ligação e WhatsApp (73) 98874-0491 · www.dramichelethemis.com.
 Dra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209 (UF a confirmar).
 
 ## O que existe

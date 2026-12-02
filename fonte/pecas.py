@@ -219,7 +219,7 @@ PECAS = {
    <img class="logo-grande" src="../../marca/logo-branco.svg">
    <h2 style="font-size:76px">Cuidado especializado, <em>perto</em> de você.</h2>
    <p class="lead" style="margin-top:10px">Para pacientes de Porto Seguro, Arraial d'Ajuda, Trancoso, Santa Cruz Cabrália, Eunápolis e de todo o extremo sul da Bahia.</p>
-   <p class="nota" style="margin-top:26px;font-style:normal">Av. Raimundo Costa Sampaio, 92 · Centro · Porto Seguro – BA<br>WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201</p>
+   <p class="nota" style="margin-top:26px;font-style:normal">Rua do Cais, 92 · Centro · Porto Seguro – BA<br>Ligação e WhatsApp (73) 98874-0491</p>
    <div class="cta" style="justify-content:center"><span class="k">AGENDE</span> dramichelethemis.com</div></div>"""),
 
  # ---------------- STORIES ----------------
@@ -236,11 +236,10 @@ PECAS = {
    <p class="lead">Otorrinolaringologia para crianças e adultos em Porto Seguro.</p>
    <ul class="pontos" style="margin-top:60px">
     <li><b>Site</b> · dramichelethemis.com</li>
-    <li><b>WhatsApp</b> · (73) 98874-0491</li>
-    <li><b>Telefone</b> · (73) 98861-2201</li></ul>"""),
+    <li><b>Ligação e WhatsApp</b> · (73) 98874-0491</li></ul>"""),
  'S05-Onde-estamos': dict(story=True, tema='claro', eyebrow='Onde estamos', corpo="""
    <h1>Clínica Otorrinolaringológica <em>Santa Catharina</em></h1>
-   <p class="lead">Av. Raimundo Costa Sampaio, 92<br>(antiga Rua do Cais) · Centro<br>Porto Seguro – BA</p>
+   <p class="lead">Rua do Cais, 92 · Centro<br>Porto Seguro – Bahia<br>Ligação e WhatsApp (73) 98874-0491</p>
    <p class="nota">Em frente à fila de entrada de carros da balsa.</p>
    <div class="cta"><span class="k">AGENDE</span> dramichelethemis.com</div>"""),
  'S03-Orelhinha': dict(story=True, tema='claro', eyebrow='Você sabia?', fonte='Lei Federal 12.303/2010.', corpo="""

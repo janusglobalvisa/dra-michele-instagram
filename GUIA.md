@@ -1,8 +1,8 @@
 # Instagram da Dra. Michele Themis — guia da rotina
 
 Clínica Otorrinolaringológica Santa Catharina · Instagram @clinicacoscportoseguro
-Av. Raimundo Costa Sampaio, 92 (antiga Rua do Cais), Centro, Porto Seguro – BA — em frente à fila de entrada de carros da balsa
-Agendamento: dramichelethemis.com · WhatsApp (73) 98874-0491 · Tel. (73) 98861-2201
+Rua do Cais, 92 (em frente à fila de entrada de carros da balsa), Centro, Porto Seguro – BA — em frente à fila de entrada de carros da balsa
+Agendamento: ligação e WhatsApp (73) 98874-0491 · www.dramichelethemis.com
 **Dra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209** (UF "BA" a confirmar)
 
 ## 1. Identidade visual
@@ -72,14 +72,13 @@ Só para comentários com palavra-chave. Nunca dar diagnóstico, nunca falar de 
 **Direct:**
 > Olá! Obrigada pelo interesse. Para agendar sua consulta com a Dra. Michele Themis (Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209):
 > 📅 Site: dramichelethemis.com
-> 💬 WhatsApp: (73) 98874-0491
-> ☎️ Telefone: (73) 98861-2201
+> 📲 Ligação e WhatsApp: (73) 98874-0491
 > Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado.
 
 (A pedido da clínica, as mensagens automáticas não usam a frase "em caso de urgência, procure o pronto-socorro".)
 
 **Perguntas sobre valor, convênio, plano, horário ou agendamento** (sem palavra-chave): resposta pública automática, só com o contato:
-> Olá! Para informações sobre valores, convênios e agendamento, fale com a nossa equipe pelo WhatsApp (73) 98874-0491 ou pelo telefone (73) 98861-2201. 💜
+> Olá! Para informações sobre valores, convênios e agendamento, fale com a nossa equipe por ligação ou WhatsApp: (73) 98874-0491. Agendamentos também pelo link www.dramichelethemis.com. 💜
 
 **Marcações** (posts de pacientes que marcam a clínica, últimas 24 h, na execução das 20h13): comentário automático
 > Obrigada pelo carinho e pela confiança! 💜 Foi um prazer cuidar de você. — Dra. Michele Themis e equipe
