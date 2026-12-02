@@ -63,31 +63,15 @@ Próximas pautas: currículo e formação no exterior (com foto), "o que esperar
 zumbido, labirintite/tontura, perda auditiva no idoso, voz e rouquidão, sinusite × resfriado, ouvido em
 viagem de avião, mergulho e barotrauma, corpo estranho no nariz/ouvido da criança, freio da língua.
 
-## 5. Respostas automáticas (ATIVAS desde 01/12/2026 — `responder.py`, tarefa "Instagram COSC · respostas" 8h13/15h13/20h13)
-Só para comentários com palavra-chave. Nunca dar diagnóstico, nunca falar de preço, prazo ou convênio.
+## 5. Respostas automáticas (ATIVAS — `responder.py`, tarefa "Instagram COSC · respostas" 8h13/15h13/20h13)
+Texto oficial da clínica, usado palavra por palavra em todas as respostas:
+> Informações e agendamentos, seguem os contatos: ligação e WhatsApp: (73) 98874-0491. Endereço: Rua do Cais, 92. Em frente à fila de entrada de carros da balsa. Centro. Porto Seguro. Bahia. Agendamentos também pelo link: http://www.dramichelethemis.com
 
-**Resposta pública no comentário:**
-> Olá! Enviamos as informações de agendamento no seu direct. 💜
-
-**Direct:**
-> Olá! Obrigada pelo interesse. Para agendar sua consulta com a Dra. Michele Themis (Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209):
-> 📅 Site: dramichelethemis.com
-> 📲 Ligação e WhatsApp: (73) 98874-0491
-> Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado.
-
-(A pedido da clínica, as mensagens automáticas não usam a frase "em caso de urgência, procure o pronto-socorro".)
-
-**Perguntas sobre valor, convênio, plano, horário ou agendamento** (sem palavra-chave): resposta pública automática, só com o contato:
-> Olá! Para informações sobre valores, convênios e agendamento, fale com a nossa equipe por ligação ou WhatsApp: (73) 98874-0491. Agendamentos também pelo link www.dramichelethemis.com. 💜
-
-**Marcações** (posts de pacientes que marcam a clínica, últimas 24 h, na execução das 20h13): comentário automático
-> Obrigada pelo carinho e pela confiança! 💜 Foi um prazer cuidar de você. — Dra. Michele Themis e equipe
-
-Stories em que a clínica é marcada não são repostados automaticamente (a API não permite).
-
-**Perguntas clínicas no direct** (ex.: "meu filho está com dor de ouvido, o que dou?"): não são respondidas
-automaticamente; a rotina avisa a clínica com resumo e sugestão de resposta. Sinais de urgência (falta de
-ar, sangramento, febre alta em bebê) → orientar pronto-socorro.
+- **Comentário com palavra-chave** (AGENDA, SONO, OUVIDO…): resposta pública "Olá! 💜 " + texto oficial, e direct com "Olá! Obrigada pelo interesse. 💜" + texto oficial + nome/CRM/RQE.
+- **Perguntas sobre valor, convênio, plano, horário ou agendamento**: resposta pública "Olá! 💜 " + texto oficial (sem citar valores).
+- **Marcações** (posts das últimas 24 h, na execução das 20h13): "Obrigada pelo carinho e pela confiança! 💜 Foi um prazer cuidar de você. — Dra. Michele Themis e equipe".
+- **Dúvidas clínicas**: não respondidas automaticamente; a clínica recebe a lista com sugestões.
+- No recesso (18/12–03/01) as respostas ganham a linha do recesso. Sem frases sobre pronto-socorro.
 
 ## 6. Pendências para ativar
 - [x] Contatos de agendamento (já nas legendas, peças e respostas).

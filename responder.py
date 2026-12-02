@@ -19,15 +19,13 @@ CHAVES = ['AGENDA', 'AGENDE', 'SONO', 'OUVIDO', 'NARIZ', 'VOZ', 'ZUMBIDO', 'TONT
           'ORELHINHA', 'CIRURGIA']
 CONTATO = 'ligação e WhatsApp (73) 98874-0491 · www.dramichelethemis.com'
 
-PUBLICA_DM = 'Olá! Enviamos as informações de agendamento no seu direct. 💜'
-PUBLICA_SEM_DM = f'Olá! Para agendar sua consulta: {CONTATO} 💜'
-DIRECT = ('Olá! Obrigada pelo interesse. 💜\n\nPara agendar sua consulta com a Dra. Michele Themis '
-          '(Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209):\n'
-          '📲 Ligação e WhatsApp: (73) 98874-0491\n🔗 Agendamentos também pelo link: www.dramichelethemis.com\n'
-          '📍 Rua do Cais, 92 – em frente à fila de entrada de carros da balsa · Centro · Porto Seguro – Bahia.\n\n'
-          'Por aqui não conseguimos orientar casos individuais — na consulta a Dra. avalia com todo o cuidado.')
-PUBLICA_INFO = ('Olá! Para informações sobre valores, convênios e agendamento, fale com a nossa equipe '
-                'por ligação ou WhatsApp: (73) 98874-0491. Agendamentos também pelo link www.dramichelethemis.com 💜')
+CONTATOS = 'Informações e agendamentos, seguem os contatos: ligação e WhatsApp: (73) 98874-0491. Endereço: Rua do Cais, 92. Em frente à fila de entrada de carros da balsa. Centro. Porto Seguro. Bahia. Agendamentos também pelo link: http://www.dramichelethemis.com'
+
+PUBLICA_DM = 'Olá! 💜 ' + CONTATOS
+PUBLICA_SEM_DM = 'Olá! 💜 ' + CONTATOS
+DIRECT = ('Olá! Obrigada pelo interesse. 💜\n\n' + CONTATOS + '\n\n'
+          'Dra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209')
+PUBLICA_INFO = 'Olá! 💜 ' + CONTATOS
 # perguntas administrativas (valor, convênio, horário, agendamento): resposta automática só com o contato
 INFO = re.compile(r'\b(valor(es)?|pre[cç]os?|quanto (custa|[eé]|fica|sai)|custa|conv[eê]nios?|planos?( de sa[uú]de)?|'
                   r'particular|unimed|hapvida|bradesco|sulam[eé]rica|cassi|aceita|atende[m]? (pelo|por|plano|conv)|'
@@ -110,8 +108,8 @@ def main():
     global DIRECT, PUBLICA_INFO, PUBLICA_SEM_DM
     if em_recesso():
         DIRECT += AVISO_RECESSO
-        PUBLICA_INFO += ' (Recesso até 03/01; retorno em 04/01.)'
-        PUBLICA_SEM_DM += ' (Recesso até 03/01; retorno em 04/01.)'
+        PUBLICA_INFO += '\n\n🎄 Recesso de 18/12 a 03/01; retorno dos atendimentos em 04/01.'
+        PUBLICA_SEM_DM += '\n\n🎄 Recesso de 18/12 a 03/01; retorno dos atendimentos em 04/01.'
     teste = '--teste' in sys.argv
     agradecidos, sem_agradecer = agradecer_marcacoes(teste)
     token_pagina = None
