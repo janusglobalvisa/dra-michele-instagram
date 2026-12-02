@@ -72,4 +72,12 @@ LEVA3 = {
     <li><b>Procure o otorrino</b> ou um pronto-atendimento o quanto antes.</li>
     <li><b>Dor forte, sangramento ou tontura</b>: atendimento imediato.</li></ul>
    <div class="cta"><span class="k">OUVIDO</span> comente para receber o link</div>"""),
+
+ 'M16-Brinco': dict(tema='claro', eyebrow='Otorrino pediátrica', fonte='Sociedade Brasileira de Pediatria; ABORL-CCF; AAO-HNS.', corpo="""
+   <span class="selo">Caso real</span>
+   <h1 style="font-size:80px">Um brinco dentro do <em>ouvido</em>.</h1>
+   <div style="display:flex;gap:40px;align-items:center;margin:34px 0 10px">
+    <img src="../../fotos/ce/brinco.jpg" style="width:440px;height:440px;object-fit:cover;border-radius:24px">
+    <ul class="pontos" style="flex:1"><li><b>Menina, 4 anos</b></li><li><b>Ouvido direito</b></li><li>Retirado no consultório, com visão direta</li></ul></div>
+   <p class="lead" style="margin-top:20px;font-size:32px">Brincos, tarraxas e bijuterias pequenas <b>ficam longe do alcance</b> das crianças. Suspeitou? <b>Não tente retirar.</b></p>"""),
 }
