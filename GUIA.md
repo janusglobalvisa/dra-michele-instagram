@@ -67,6 +67,7 @@ viagem de avião, mergulho e barotrauma, corpo estranho no nariz/ouvido da crian
 Texto oficial da clínica, usado palavra por palavra em todas as respostas:
 > Informações e agendamentos, seguem os contatos: ligação e WhatsApp: (73) 98874-0491. Endereço: Rua do Cais, 92. Em frente à fila de entrada de carros da balsa. Centro. Porto Seguro. Bahia. Agendamentos também pelo link: http://www.dramichelethemis.com
 
+- Links não são clicáveis em legendas/comentários: respostas públicas terminam com "O link está na nossa bio…"; legendas usam "🔗 Agende pelo link na bio (dramichelethemis.com)".
 - **Comentário com palavra-chave** (AGENDA, SONO, OUVIDO…): resposta pública "Olá! 💜 " + texto oficial, e direct com "Olá! Obrigada pelo interesse. 💜" + texto oficial + nome/CRM/RQE.
 - **Perguntas sobre valor, convênio, plano, horário ou agendamento**: resposta pública "Olá! 💜 " + texto oficial (sem citar valores).
 - **Marcações** (posts das últimas 24 h, na execução das 20h13): "Obrigada pelo carinho e pela confiança! 💜 Foi um prazer cuidar de você. — Dra. Michele Themis e equipe".

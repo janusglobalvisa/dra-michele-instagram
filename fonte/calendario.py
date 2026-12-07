@@ -9,7 +9,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILA = os.path.join(RAIZ, 'fila.json')
 AVISO = 'Conteúdo informativo; não substitui a consulta médica.'
 ASS = ('\n\nDra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209\n'
-       'Clínica Otorrinolaringológica Santa Catharina\n📍 Rua do Cais, 92 – em frente à fila de entrada de carros da balsa · Centro · Porto Seguro/BA\n📲 Informações e agendamentos: ligação e WhatsApp (73) 98874-0491\n🔗 Agendamentos também pelo link: www.dramichelethemis.com')
+       'Clínica Otorrinolaringológica Santa Catharina\n📍 Rua do Cais, 92 – em frente à fila de entrada de carros da balsa · Centro · Porto Seguro/BA\n📲 Informações e agendamentos: ligação e WhatsApp (73) 98874-0491\n🔗 Agende pelo link na bio (dramichelethemis.com)')
 BASE_TAGS = '\n.\n.\n#otorrino #otorrinolaringologia #portoseguro #portosegurobahia #extremosuldabahia '
 
 

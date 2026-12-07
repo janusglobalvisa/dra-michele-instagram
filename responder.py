@@ -21,11 +21,11 @@ CONTATO = 'ligação e WhatsApp (73) 98874-0491 · www.dramichelethemis.com'
 
 CONTATOS = 'Informações e agendamentos, seguem os contatos: ligação e WhatsApp: (73) 98874-0491. Endereço: Rua do Cais, 92. Em frente à fila de entrada de carros da balsa. Centro. Porto Seguro. Bahia. Agendamentos também pelo link: http://www.dramichelethemis.com'
 
-PUBLICA_DM = 'Olá! 💜 ' + CONTATOS
-PUBLICA_SEM_DM = 'Olá! 💜 ' + CONTATOS
+PUBLICA_DM = 'Olá! 💜 ' + CONTATOS + ' O link está na nossa bio e também enviamos no seu direct.'
+PUBLICA_SEM_DM = 'Olá! 💜 ' + CONTATOS + ' O link está na nossa bio.'
 DIRECT = ('Olá! Obrigada pelo interesse. 💜\n\n' + CONTATOS + '\n\n'
           'Dra. Michele Themis · Otorrinolaringologista · CRM-BA 23.184 · RQE 10.209')
-PUBLICA_INFO = 'Olá! 💜 ' + CONTATOS
+PUBLICA_INFO = 'Olá! 💜 ' + CONTATOS + ' O link está na nossa bio.'
 # perguntas administrativas (valor, convênio, horário, agendamento): resposta automática só com o contato
 INFO = re.compile(r'\b(valor(es)?|pre[cç]os?|quanto (custa|[eé]|fica|sai)|custa|conv[eê]nios?|planos?( de sa[uú]de)?|'
                   r'particular|unimed|hapvida|bradesco|sulam[eé]rica|cassi|aceita|atende[m]? (pelo|por|plano|conv)|'
