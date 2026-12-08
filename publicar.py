@@ -65,8 +65,40 @@ def url_publica(url):
         pass  # rede desta sessão pode não alcançar o host; o Instagram valida de novo
 
 
+def _chave(txt):
+    return ' '.join((txt or '').split())[:90]
+
+
+def sincronizar(fila):
+    """Marca como publicado o que já está no Instagram (compara o início da legenda).
+    Deixa o sistema correto mesmo quando a fila.json não pôde ser salva no GitHub."""
+    ig = fila['config']['ig_user_id']
+    midias = api(fila, 'GET', f'{ig}/media', {'fields': 'caption,permalink,timestamp', 'limit': 50}).get('data', [])
+    vistos = {_chave(m.get('caption')): m for m in midias if m.get('caption')}
+    n = 0
+    for p in fila['posts']:
+        if p['tipo'] != 'story' and p['status'] in ('pendente', 'erro') and _chave(p['legenda']) in vistos:
+            m = vistos[_chave(p['legenda'])]
+            p['status'], p['erro'], p['permalink'] = 'publicado', None, m.get('permalink')
+            p['publicado_em'] = m.get('timestamp')
+            n += 1
+            # o Story de chamada do mesmo dia saiu junto
+            for t in fila['posts']:
+                if t['tipo'] == 'story' and t['id'].startswith('t-') and t.get('data') == p.get('data') and t['status'] == 'pendente':
+                    t['status'], t['publicado_em'] = 'publicado', m.get('timestamp')
+    if n:
+        print(f'SINCRONIZADO: {n} item(ns) já estavam no Instagram e foram marcados como publicados.')
+    return n
+
+
 def publicar(fila, post):
     cfg, ig = fila['config'], fila['config']['ig_user_id']
+    if post.get('tipo') != 'story':
+        recentes = api(fila, 'GET', f'{ig}/media', {'fields': 'caption,permalink', 'limit': 25}).get('data', [])
+        for m in recentes:
+            if _chave(m.get('caption')) == _chave(post['legenda']):
+                print(f"JÁ PUBLICADO (não repete): {post['id']}")
+                return m.get('permalink')
     tipo = post.get('tipo')
     leg = post['legenda']
     if tipo in ('feed', 'carrossel') and ('{CONTATO}' in leg or ('Fonte:' in leg and 'Conteúdo informativo' not in leg)):
@@ -104,6 +136,8 @@ def publicar(fila, post):
 def hoje(fila):
     from zoneinfo import ZoneInfo
     dia = datetime.now(ZoneInfo('America/Sao_Paulo')).date().isoformat()
+    sincronizar(fila)
+    salvar(fila)
     ordem = {'feed': 0, 'carrossel': 0, 'reel': 1, 'story': 2}
     do_dia = sorted([p for p in fila['posts'] if p.get('data') == dia], key=lambda p: ordem[p['tipo']])
     erros = 0
