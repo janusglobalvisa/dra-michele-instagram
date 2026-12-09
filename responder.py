@@ -104,6 +104,30 @@ def agradecer_marcacoes(teste):
     return feitos, falhas
 
 
+def directs_sem_resposta(horas=12):
+    """Lista conversas do direct (inclui respostas a Stories) cuja última mensagem é do paciente.
+    Só leitura: nada é enviado e nada é gravado no repositório."""
+    limite = datetime.now(timezone.utc) - timedelta(hours=horas)
+    try:
+        conv = api('GET', f'{IG}/conversations', {
+            'fields': 'updated_time,messages.limit(1){from,message,created_time}', 'limit': 25}).get('data', [])
+    except Exception as e:
+        return [f'(não foi possível ler o direct: {str(e)[:120]})']
+    out = []
+    for c in conv:
+        msgs = c.get('messages', {}).get('data', [])
+        if not msgs:
+            continue
+        m = msgs[0]
+        quando = datetime.strptime(m['created_time'], '%Y-%m-%dT%H:%M:%S%z')
+        quem = (m.get('from') or {}).get('username', '')
+        if quando < limite or quem == CONTA:
+            continue
+        txt = (m.get('message') or '[mídia, resposta a story ou figurinha]').replace('\n', ' ')[:160]
+        out.append(f'- {quando.astimezone(timezone(timedelta(hours=-3))):%d/%m %H:%M} · "{txt}"')
+    return out
+
+
 def main():
     global DIRECT, PUBLICA_INFO, PUBLICA_SEM_DM
     if em_recesso():
@@ -161,6 +185,10 @@ def main():
     if perguntas:
         print('PERGUNTAS SEM PALAVRA-CHAVE (responder manualmente, sem preço/diagnóstico):')
         print('\n'.join(perguntas))
+    pendentes_dm = directs_sem_resposta()
+    if pendentes_dm:
+        print('DIRECTS SEM RESPOSTA (últimas 12 h — responder pelo app):')
+        print('\n'.join(pendentes_dm))
     if erros:
         print('ERROS:\n' + '\n'.join(erros))
         sys.exit(1)
