@@ -104,6 +104,29 @@ def agradecer_marcacoes(teste):
     return feitos, falhas
 
 
+def stories_para_repostar(horas=24):
+    """Menções da clínica em Stories de pacientes (últimas 24 h, enquanto o Story ainda está no ar).
+    Só leitura: a API não permite repostar; a clínica reposta pelo app."""
+    limite = datetime.now(timezone.utc) - timedelta(hours=horas)
+    try:
+        conv = api('GET', f'{IG}/conversations', {
+            'fields': 'messages.limit(10){created_time,from,story}', 'limit': 25}).get('data', [])
+    except Exception as e:
+        return [f'(não foi possível ler as menções: {str(e)[:120]})']
+    out = []
+    for c in conv:
+        for m in c.get('messages', {}).get('data', []):
+            if not (m.get('story') or {}).get('mention'):
+                continue
+            quem = (m.get('from') or {}).get('username', '')
+            quando = datetime.strptime(m['created_time'], '%Y-%m-%dT%H:%M:%S%z')
+            if quem == CONTA or quando < limite:
+                continue
+            ate = (quando + timedelta(hours=24)).astimezone(timezone(timedelta(hours=-3)))
+            out.append(f'- 📌 @{quem} marcou a clínica em um Story · dá para repostar até {ate:%d/%m %H:%M}')
+    return out
+
+
 def directs_sem_resposta(horas=12):
     """Lista conversas do direct (inclui respostas a Stories) cuja última mensagem é do paciente.
     Só leitura: nada é enviado e nada é gravado no repositório."""
@@ -185,6 +208,10 @@ def main():
     if perguntas:
         print('PERGUNTAS SEM PALAVRA-CHAVE (responder manualmente, sem preço/diagnóstico):')
         print('\n'.join(perguntas))
+    repostar = stories_para_repostar()
+    if repostar:
+        print('STORIES PARA REPOSTAR (direct → "mencionou você no story" → Adicionar ao seu story; sem resultado de tratamento, antes/depois ou exames):')
+        print('\n'.join(repostar))
     pendentes_dm = directs_sem_resposta()
     if pendentes_dm:
         print('DIRECTS SEM RESPOSTA (últimas 12 h — responder pelo app):')
